@@ -2,21 +2,22 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://vlw4w8qki4uo"
-path="res://.godot/imported/tropical wiggler.png-40d4120666e216bea41c16f29b05a072.ctex"
+uid="uid://clgh03dbe166e"
+path="res://.godot/imported/39_king_dedede.png-f23596e9f6bfb5bd6ab780beb4319eaa.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://character_packs/super_mario/images/tropical wiggler.png"
-dest_files=["res://.godot/imported/tropical wiggler.png-40d4120666e216bea41c16f29b05a072.ctex"]
+source_file="res://character_packs/smash_bros/images/39_king_dedede.png"
+dest_files=["res://.godot/imported/39_king_dedede.png-f23596e9f6bfb5bd6ab780beb4319eaa.ctex"]
 
 [params]
 
 compress/mode=0
 compress/high_quality=false
+compress/high_quality_mode=0
 compress/lossy_quality=0.7
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0
@@ -25,6 +26,8 @@ compress/normal_map=0
 compress/channel_pack=0
 mipmaps/generate=false
 mipmaps/limit=-1
+mipmaps/preserve_alpha_test_coverage=false
+mipmaps/alpha_test_threshold=0.5
 roughness/mode=0
 roughness/src_normal=""
 process/channel_remap/red=0

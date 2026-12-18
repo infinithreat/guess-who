@@ -1,0 +1,23 @@
+{
+  "pack_display_name": "Breaking Bad / BCS",
+  "subpacks": [
+  {
+    "name": "Breaking Bad",
+    "characters": [
+    {
+      "display_name": "Walter White",
+      "file_name": "waltuh"
+    }
+      ]
+    },
+    {
+    "name": "Better Call Saul",
+    "characters": [ 
+    {
+      "display_name": "Jimmy McGill",
+      "file_name": "jimmy_mcgill"
+    }
+      ]
+    }
+  ]
+}
