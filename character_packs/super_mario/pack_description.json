@@ -1,6 +1,9 @@
 {
   "pack_display_name": "Super Mario",
-  "uncategorized": [
+  "subpacks": [
+  {
+    "name": "Super Mario Mainstays (Classic)",
+    "characters": [
     {
       "display_name": "Mario",
       "file_name": "mario"
@@ -38,16 +41,8 @@
       "file_name": "bowser"
     },
     {
-      "display_name": "Bowser Jr.",
-      "file_name": "bowser_junior"
-    },
-    {
       "display_name": "Toad",
       "file_name": "toad"
-    },
-    {
-      "display_name": "Toadette",
-      "file_name": "toadette"
     },
     {
       "display_name": "Donkey Kong",
@@ -56,34 +51,23 @@
     {
       "display_name": "Diddy Kong",
       "file_name": "diddy_kong"
+    }
+      ]
     },
     {
-      "display_name": "Chain Chomp",
-      "file_name": "chain_chomp"
+    "name": "Super Mario Mainstays (Modern)",
+    "characters": [
+    {
+      "display_name": "Bowser Jr.",
+      "file_name": "bowser_junior"
     },
     {
-      "display_name": "Dry Bones",
-      "file_name": "dry_bones"
-    },
-    {
-      "display_name": "Professor E. Gadd",
-      "file_name": "e_gadd"
-    },
-    {
-      "display_name": "Goomba",
-      "file_name": "goomba"
-    },
-    {
-      "display_name": "Koopa Troopa",
-      "file_name": "koopa_troopa"
+      "display_name": "Toadette",
+      "file_name": "toadette"
     },
     {
       "display_name": "King Boo",
       "file_name": "king_boo"
-    },
-    {
-      "display_name": "Lakitu",
-      "file_name": "lakitu"
     },
     {
       "display_name": "Nabbit",
@@ -96,10 +80,1778 @@
     {
       "display_name": "Rosalina",
       "file_name": "rosalina"
+    }
+      ]
+    },
+    {
+    "name": "Classic Era Enemies",
+    "characters": [
+    {
+      "display_name": "Albatoss",
+      "file_name": "albatoss"
+    },
+    {
+      "display_name": "Angry Sun",
+      "file_name": "angry_sun"
+    },
+    {
+      "display_name": "Bomber Bill",
+      "file_name": "big_bill"
+    },
+    {
+      "display_name": "Blargg",
+      "file_name": "blargg"
+    },
+    {
+      "display_name": "Blooper",
+      "file_name": "blooper"
+    },
+    {
+      "display_name": "Blurp",
+      "file_name": "blurp"
+    },
+    {
+      "display_name": "Bob-Omb",
+      "file_name": "bob_omb"
+    },
+    {
+      "display_name": "Bombshell Koopa",
+      "file_name": "bombshell_koopa"
+    },
+    {
+      "display_name": "Bony Beetle",
+      "file_name": "bony_beetle"
+    },
+    {
+      "display_name": "Boo",
+      "file_name": "boo"
+    },
+    {
+      "display_name": "Boomerang Bro",
+      "file_name": "boomerang_bro"
+    },
+    {
+      "display_name": "Bullet Bill",
+      "file_name": "bullet_bill"
+    },
+    {
+      "display_name": "Buster Beetle",
+      "file_name": "buster_beetle"
+    },
+    {
+      "display_name": "Buzzy Beetle",
+      "file_name": "buzzy_beetle"
+    },
+    {
+      "display_name": "Chain Chomp",
+      "file_name": "chain_chomp"
+    },
+    {
+      "display_name": "Chargin' Chuck",
+      "file_name": "chargin_chuck"
+    },
+    {
+      "display_name": "Cheep Cheep",
+      "file_name": "cheep_cheep"
+    },
+    {
+      "display_name": "Cobrat",
+      "file_name": "cobrat"
+    },
+    {
+      "display_name": "Dino Rhino",
+      "file_name": "dino_rhino"
+    },
+    {
+      "display_name": "Driver Goomba",
+      "file_name": "driver_goomba"
+    },
+    {
+      "display_name": "Dry Bones",
+      "file_name": "dry_bones"
+    },
+    {
+      "display_name": "Eerie",
+      "file_name": "eerie"
+    },
+    {
+      "display_name": "Fire Bro",
+      "file_name": "fire_bro"
+    },
+    {
+      "display_name": "Fire Piranha Plant",
+      "file_name": "fire_piranha_plant"
+    },
+    {
+      "display_name": "Fire Snake",
+      "file_name": "fire_snake"
+    },
+    {
+      "display_name": "Fish Bone",
+      "file_name": "fish_bone"
+    },
+    {
+      "display_name": "Fishin' Boo",
+      "file_name": "fishin_boo"
+    },
+    {
+      "display_name": "Flame Chomp",
+      "file_name": "flame_chomp"
+    },
+    {
+      "display_name": "Flurry",
+      "file_name": "flurry_usa"
+    },
+    {
+      "display_name": "Fuzzy",
+      "file_name": "fuzzy"
+    },
+    {
+      "display_name": "Galoomba",
+      "file_name": "galoomba"
+    },
+    {
+      "display_name": "Goomba",
+      "file_name": "goomba"
+    },
+    {
+      "display_name": "Goombo",
+      "file_name": "goombo"
+    },
+    {
+      "display_name": "Hammer Bro",
+      "file_name": "hammer_bro"
+    },
+    {
+      "display_name": "Hoopster",
+      "file_name": "hoopster"
+    },
+    {
+      "display_name": "Hot Foot",
+      "file_name": "hot_foot"
+    },
+    {
+      "display_name": "Hothead",
+      "file_name": "hothead"
+    },
+    {
+      "display_name": "Jelectro",
+      "file_name": "jelectro"
+    },
+    {
+      "display_name": "Koopa Paratroopa",
+      "file_name": "koopa_paratroopa"
+    },
+    {
+      "display_name": "Koopa Troopa",
+      "file_name": "koopa_troopa"
+    },
+    {
+      "display_name": "Lakitu",
+      "file_name": "lakitu"
+    },
+    {
+      "display_name": "Lava Bubble",
+      "file_name": "lava_bubble"
+    },
+    {
+      "display_name": "Lava Lotus",
+      "file_name": "lava_lotus"
+    },
+    {
+      "display_name": "Magikoopa",
+      "file_name": "magikoopa"
+    },
+    {
+      "display_name": "Mechakoopa",
+      "file_name": "mechakoopa"
+    },
+    {
+      "display_name": "Mega Mole",
+      "file_name": "mega_mole"
+    },
+    {
+      "display_name": "Monty Mole",
+      "file_name": "monty_mole"
+    },
+    {
+      "display_name": "Muncher",
+      "file_name": "muncher"
+    },
+    {
+      "display_name": "Ninji",
+      "file_name": "ninji"
+    },
+    {
+      "display_name": "Nipper Plant",
+      "file_name": "nipper_plant"
+    },
+    {
+      "display_name": "Parabeetle",
+      "file_name": "parabeetle"
+    },
+    {
+      "display_name": "Phanto",
+      "file_name": "phanto"
+    },
+    {
+      "display_name": "Pidgit",
+      "file_name": "pidgit"
+    },
+    {
+      "display_name": "Piranha Plant",
+      "file_name": "piranha_plant"
+    },
+    {
+      "display_name": "Pokey",
+      "file_name": "pokey"
+    },
+    {
+      "display_name": "Porcupuffer",
+      "file_name": "porcupuffer"
+    },
+    {
+      "display_name": "Rex",
+      "file_name": "rex"
+    },
+    {
+      "display_name": "Rip Van Fish",
+      "file_name": "rip_van_fish"
+    },
+    {
+      "display_name": "Rocky Wrench",
+      "file_name": "rocky_wrench"
+    },
+    {
+      "display_name": "Roketon",
+      "file_name": "roketon"
+    },
+    {
+      "display_name": "Roto Disc",
+      "file_name": "roto_disc"
+    },
+    {
+      "display_name": "Shoe Goomba",
+      "file_name": "shoe_goomba"
     },
     {
       "display_name": "Shy Guy",
       "file_name": "shy_guy"
     },
+    {
+      "display_name": "Sidestepper",
+      "file_name": "sidestepper"
+    },
+    {
+      "display_name": "Sledge Bro",
+      "file_name": "sledge_bro"
+    },
+    {
+      "display_name": "Snifit",
+      "file_name": "snifit"
+    },
+    {
+      "display_name": "Spike",
+      "file_name": "spike"
+    },
+    {
+      "display_name": "Spike Top",
+      "file_name": "spike_top"
+    },
+    {
+      "display_name": "Spiny",
+      "file_name": "spiny"
+    },
+    {
+      "display_name": "Spiny Cheep",
+      "file_name": "spiny_cheep"
+    },
+    {
+      "display_name": "Sumo Bro",
+      "file_name": "sumo_bro"
+    },
+    {
+      "display_name": "Swoop",
+      "file_name": "swoop"
+    },
+    {
+      "display_name": "Thwimp",
+      "file_name": "thwimp"
+    },
+    {
+      "display_name": "Thwomp",
+      "file_name": "thwomp"
+    },
+    {
+      "display_name": "Tokotoko",
+      "file_name": "tokotoko"
+    },
+    {
+      "display_name": "Torpedo Ted",
+      "file_name": "torpedo_ted"
+    },
+    {
+      "display_name": "Trouter",
+      "file_name": "trouter"
+    },
+    {
+      "display_name": "Tweeter",
+      "file_name": "tweeter"
+    },
+    {
+      "display_name": "Urchin",
+      "file_name": "urchin"
+    },
+    {
+      "display_name": "Virus",
+      "file_name": "virus",
+      "pack_display_override": "Dr. Mario"
+    },
+    {
+      "display_name": "Volcano Lotus",
+      "file_name": "volcano_lotus"
+    },
+    {
+      "display_name": "Wiggler",
+      "file_name": "wiggler"
+    }
+      ]
+    },
+    {
+    "name": "Land 2 Enemies",
+    "characters": [
+    {
+      "display_name": "Ant",
+      "file_name": "ant"
+    },
+    {
+      "display_name": "Aqua Goomba",
+      "file_name": "aqua_goomba"
+    },
+    {
+      "display_name": "Battle Beetle",
+      "file_name": "battle_beetle"
+    },
+    {
+      "display_name": "Bear",
+      "file_name": "bear"
+    },
+    {
+      "display_name": "Bee Fly",
+      "file_name": "bee_fly"
+    },
+    {
+      "display_name": "Beebee",
+      "file_name": "beebee"
+    },
+    {
+      "display_name": "Bero",
+      "file_name": "bero"
+    },
+    {
+      "display_name": "Bigbee",
+      "file_name": "bigbee"
+    },
+    {
+      "display_name": "Birdfish",
+      "file_name": "birdfish"
+    },
+    {
+      "display_name": "Bomubomu",
+      "file_name": "bomubomu"
+    },
+    {
+      "display_name": "Bopping Toady",
+      "file_name": "bopping_toady"
+    },
+    {
+      "display_name": "Chikunto",
+      "file_name": "chikunto"
+    },
+    {
+      "display_name": "Collector",
+      "file_name": "collector"
+    },
+    {
+      "display_name": "Dokanto",
+      "file_name": "dokanto"
+    },
+    {
+      "display_name": "Dondon",
+      "file_name": "dondon"
+    },
+    {
+      "display_name": "Fireball Boy",
+      "file_name": "fireball_boy"
+    },
+    {
+      "display_name": "Floating Face",
+      "file_name": "floating_face"
+    },
+    {
+      "display_name": "Ghost Goomba",
+      "file_name": "ghost_goomba"
+    },
+    {
+      "display_name": "Goronto",
+      "file_name": "goronto"
+    },
+    {
+      "display_name": "Grubby",
+      "file_name": "grubby"
+    },
+    {
+      "display_name": "Honebon",
+      "file_name": "honebon"
+    },
+    {
+      "display_name": "Jack In The Box",
+      "file_name": "jack_in_the_box"
+    },
+    {
+      "display_name": "Karakara",
+      "file_name": "karakara"
+    },
+    {
+      "display_name": "Kiddokatto",
+      "file_name": "kiddokatto"
+    },
+    {
+      "display_name": "Kurokyura",
+      "file_name": "kurokyura"
+    },
+    {
+      "display_name": "Kyororo",
+      "file_name": "kyororo"
+    },
+    {
+      "display_name": "Kyotonbo",
+      "file_name": "kyotonbo"
+    },
+    {
+      "display_name": "Masked Ghoul",
+      "file_name": "masked_ghoul"
+    },
+    {
+      "display_name": "Moofish",
+      "file_name": "moofish"
+    },
+    {
+      "display_name": "No 48",
+      "file_name": "no_forty_eight"
+    },
+    {
+      "display_name": "Noko Bombette",
+      "file_name": "noko_bombette"
+    },
+    {
+      "display_name": "Pikku",
+      "file_name": "pikku"
+    },
+    {
+      "display_name": "Poro",
+      "file_name": "poro"
+    },
+    {
+      "display_name": "Ragumo",
+      "file_name": "ragumo"
+    },
+    {
+      "display_name": "Rerere",
+      "file_name": "rerere"
+    },
+    {
+      "display_name": "Satellite",
+      "file_name": "satellite"
+    },
+    {
+      "display_name": "Screw",
+      "file_name": "screw"
+    },
+    {
+      "display_name": "Shark",
+      "file_name": "shark"
+    },
+    {
+      "display_name": "Skeleton bee",
+      "file_name": "skeleton_bee"
+    },
+    {
+      "display_name": "Spikey",
+      "file_name": "spikey_sml2"
+    },
+    {
+      "display_name": "Tamara",
+      "file_name": "tamara"
+    },
+    {
+      "display_name": "Unera",
+      "file_name": "unera"
+    },
+    {
+      "display_name": "Unibo",
+      "file_name": "unibo"
+    }
+      ]
+    },
+    {
+    "name": "Middle Era Enemies",
+    "characters": [
+    {
+      "display_name": "Amp",
+      "file_name": "amp"
+    },
+    {
+      "display_name": "Balloon Boo",
+      "file_name": "balloon_boo"
+    },
+    {
+      "display_name": "Blockhopper",
+      "file_name": "blockhopper"
+    },
+    {
+      "display_name": "Bloopad",
+      "file_name": "bloopad"
+    },
+    {
+      "display_name": "Blue Crabber",
+      "file_name": "blue_crabber"
+    },
+    {
+      "display_name": "Blue Electrokoopa",
+      "file_name": "blue_electrokoopa"
+    },
+    {
+      "display_name": "Blue Swipin' Stu",
+      "file_name": "blue_swipin_stu"
+    },
+    {
+      "display_name": "Bomb Boo",
+      "file_name": "bomb_boo"
+    },
+    {
+      "display_name": "Bomp",
+      "file_name": "bomp"
+    },
+    {
+      "display_name": "Bone Twister",
+      "file_name": "bone_twister"
+    },
+    {
+      "display_name": "Bopping Toady",
+      "file_name": "bopping_toady"
+    },
+    {
+      "display_name": "Bonefin",
+      "file_name": "bonefin"
+    },
+    {
+      "display_name": "Bookend",
+      "file_name": "bookend"
+    },
+    {
+      "display_name": "Bramball",
+      "file_name": "bramball"
+    },
+    {
+      "display_name": "Broozer",
+      "file_name": "broozer"
+    },
+    {
+      "display_name": "Bulber",
+      "file_name": "bulber"
+    },
+    {
+      "display_name": "Bully",
+      "file_name": "bully"
+    },
+    {
+      "display_name": "Cataquack",
+      "file_name": "cataquack"
+    },
+    {
+      "display_name": "Chain Chomplet",
+      "file_name": "chain_chomplet"
+    },
+    {
+      "display_name": "Cheep Chomp",
+      "file_name": "cheep_chomp"
+    },
+    {
+      "display_name": "Choppah",
+      "file_name": "choppah"
+    },
+    {
+      "display_name": "Chuckya",
+      "file_name": "chuckya"
+    },
+    {
+      "display_name": "Clampy",
+      "file_name": "clampy"
+    },
+    {
+      "display_name": "Cluckboom",
+      "file_name": "cluckboom"
+    },
+    {
+      "display_name": "Cooligan",
+      "file_name": "cooligan"
+    },
+    {
+      "display_name": "Cosmic Clone",
+      "file_name": "cosmic_clone"
+    },
+    {
+      "display_name": "Crowber",
+      "file_name": "crowber"
+    },
+    {
+      "display_name": "Digga",
+      "file_name": "digga"
+    },
+    {
+      "display_name": "Electrokoopa King",
+      "file_name": "electrokoopa_king"
+    },
+    {
+      "display_name": "Elite Octogooomba",
+      "file_name": "elite_octogoomba"
+    },
+    {
+      "display_name": "Fizzlit",
+      "file_name": "fizzlit"
+    },
+    {
+      "display_name": "Flipbug",
+      "file_name": "flipbug"
+    },
+    {
+      "display_name": "Flomp",
+      "file_name": "flomp"
+    },
+    {
+      "display_name": "Foo",
+      "file_name": "foo"
+    },
+    {
+      "display_name": "Fwoosh",
+      "file_name": "fwoosh"
+    },
+    {
+      "display_name": "Gold Bullet Bill",
+      "file_name": "gold_bullet_bill"
+    },
+    {
+      "display_name": "Gooble",
+      "file_name": "gooble"
+    },
+    {
+      "display_name": "Goombeetle",
+      "file_name": "goombeetle"
+    },
+    {
+      "display_name": "Grindel",
+      "file_name": "grindel"
+    },
+    {
+      "display_name": "Gringill",
+      "file_name": "gringill"
+    },
+    {
+      "display_name": "Heave-Ho",
+      "file_name": "heave-ho"
+    },
+    {
+      "display_name": "Homing Chomp",
+      "file_name": "homing_chomp"
+    },
+    {
+      "display_name": "Huckit Crab",
+      "file_name": "huckit_crab"
+    },
+    {
+      "display_name": "Ice Bro",
+      "file_name": "ice_bro"
+    },
+    {
+      "display_name": "Jack-O-Goomba",
+      "file_name": "jack-o-goomba"
+    },
+    {
+      "display_name": "Jellybeam",
+      "file_name": "jellybeam"
+    },
+    {
+      "display_name": "Kab-omb",
+      "file_name": "kab-omb"
+    },
+    {
+      "display_name": "King Bill",
+      "file_name": "king_bill"
+    },
+    {
+      "display_name": "Klamber",
+      "file_name": "klamber"
+    },
+    {
+      "display_name": "Klepto",
+      "file_name": "klepto"
+    },
+    {
+      "display_name": "Kleptoad",
+      "file_name": "kleptoad"
+    },
+    {
+      "display_name": "Lil' Brr",
+      "file_name": "lil_brr"
+    },
+    {
+      "display_name": "Lil' Cinder",
+      "file_name": "lil_cinder"
+    },
+    {
+      "display_name": "Mad Piano",
+      "file_name": "mad_piano"
+    },
+    {
+      "display_name": "Magmaargh",
+      "file_name": "magmaargh"
+    },
+    {
+      "display_name": "Magmaw",
+      "file_name": "magmaw"
+    },
+    {
+      "display_name": "Mandibug",
+      "file_name": "mandibug"
+    },
+    {
+      "display_name": "Manta",
+      "file_name": "manta"
+    },
+    {
+      "display_name": "Mattermouth",
+      "file_name": "mattermouth"
+    },
+    {
+      "display_name": "Maw Ray",
+      "file_name": "maw_ray"
+    },
+    {
+      "display_name": "Moneybag",
+      "file_name": "moneybag"
+    },
+    {
+      "display_name": "Monty",
+      "file_name": "monty"
+    },
+    {
+      "display_name": "Mr. Blizzard",
+      "file_name": "mr_blizzard"
+    },
+    {
+      "display_name": "Mr. I",
+      "file_name": "mr_i"
+    },
+    {
+      "display_name": "Octoboo",
+      "file_name": "octoboo"
+    },
+    {
+      "display_name": "Octogoomba",
+      "file_name": "octogoomba"
+    },
+    {
+      "display_name": "Octoguy",
+      "file_name": "octoguy"
+    },
+    {
+      "display_name": "Piranhabon",
+      "file_name": "piranhabon"
+    },
+    {
+      "display_name": "Plurp",
+      "file_name": "plurp"
+    },
+    {
+      "display_name": "Poink",
+      "file_name": "poink"
+    },
+    {
+      "display_name": "Pokey Head",
+      "file_name": "pokey_head"
+    },
+    {
+      "display_name": "Pupdozer",
+      "file_name": "pupdozer"
+    },
+    {
+      "display_name": "Red Crabber",
+      "file_name": "red_crabber"
+    },
+    {
+      "display_name": "Red Electrokoopa",
+      "file_name": "red_electrokoopa"
+    },
+    {
+      "display_name": "Rhomp",
+      "file_name": "rhomp"
+    },
+    {
+      "display_name": "Rocto",
+      "file_name": "rocto"
+    },
+    {
+      "display_name": "Scaredy Rat",
+      "file_name": "scaredy_rat"
+    },
+    {
+      "display_name": "Scuttlebug",
+      "file_name": "scuttlebug"
+    },
+    {
+      "display_name": "Seedy Pot",
+      "file_name": "seedy_pot"
+    },
+    {
+      "display_name": "Sentry Beam",
+      "file_name": "sentry_beam"
+    },
+    {
+      "display_name": "Sentry Garage",
+      "file_name": "sentry_garage"
+    },
+    {
+      "display_name": "Skeeter",
+      "file_name": "skeeter"
+    },
+    {
+      "display_name": "Slurple",
+      "file_name": "slurple"
+    },
+    {
+      "display_name": "Smeech",
+      "file_name": "smeech"
+    },
+    {
+      "display_name": "Snailicorn",
+      "file_name": "snailicorn"
+    },
+    {
+      "display_name": "Snoodle",
+      "file_name": "snoodle"
+    },
+    {
+      "display_name": "Snooza Koopa",
+      "file_name": "snooza_koopa"
+    },
+    {
+      "display_name": "Snow Spike",
+      "file_name": "snow_spike"
+    },
+    {
+      "display_name": "Spangler",
+      "file_name": "spangler"
+    },
+    {
+      "display_name": "Spike Bass",
+      "file_name": "spike_bass"
+    },
+    {
+      "display_name": "Spiky Topman",
+      "file_name": "spiky_topman"
+    },
+    {
+      "display_name": "Spindel",
+      "file_name": "spindel"
+    },
+    {
+      "display_name": "Spindrift",
+      "file_name": "spindrift"
+    },
+    {
+      "display_name": "Spinecone",
+      "file_name": "spinecone"
+    },
+    {
+      "display_name": "Spiny Piranha Plant",
+      "file_name": "spiny_piranha_plant"
+    },
+    {
+      "display_name": "Splunkin",
+      "file_name": "splunkin"
+    },
+    {
+      "display_name": "Spoing",
+      "file_name": "spoing"
+    },
+    {
+      "display_name": "Spring Topman",
+      "file_name": "spring_topman"
+    },
+    {
+      "display_name": "Spring Vault",
+      "file_name": "spring_vault"
+    },
+    {
+      "display_name": "Squiggler",
+      "file_name": "squiggler"
+    },
+    {
+      "display_name": "Strollin Stu'",
+      "file_name": "strollin_stu"
+    },
+    {
+      "display_name": "Sushi",
+      "file_name": "sushi"
+    },
+    {
+      "display_name": "Swaphopper",
+      "file_name": "swaphopper"
+    },
+    {
+      "display_name": "Topmini",
+      "file_name": "topmini"
+    },
+    {
+      "display_name": "Tox Box",
+      "file_name": "tox_box"
+    },
+    {
+      "display_name": "Tracks",
+      "file_name": "tracks"
+    },
+    {
+      "display_name": "Twirlip",
+      "file_name": "twirlip"
+    },
+    {
+      "display_name": "Undergrunt",
+      "file_name": "undergrunt"
+    },
+    {
+      "display_name": "Whimp",
+      "file_name": "whimp"
+    },
+    {
+      "display_name": "Whomp",
+      "file_name": "whomp"
+    }
+      ]
+    },
+    {
+    "name": "Modern Era Enemies",
+    "characters": [
+    {
+      "display_name": "Anglefish",
+      "file_name": "anglefish"
+    },
+    {
+      "display_name": "Ant Trooper",
+      "file_name": "ant_trooper"
+    },
+    {
+      "display_name": "Armad",
+      "file_name": "armad"
+    },
+    {
+      "display_name": "Astro-Lanceur",
+      "file_name": "astro-lanceur"
+    },
+    {
+      "display_name": "Baboom",
+      "file_name": "baboom"
+    },
+    {
+      "display_name": "Biddybud",
+      "file_name": "biddybud"
+    },
+    {
+      "display_name": "Bitefrost",
+      "file_name": "bitefrost"
+    },
+    {
+      "display_name": "Blewbird",
+      "file_name": "blewbird"
+    },
+    {
+      "display_name": "Blockstepper",
+      "file_name": "blockstepper"
+    },
+    {
+      "display_name": "Blokkablok",
+      "file_name": "blokkablok"
+    },
+    {
+      "display_name": "Bloomp",
+      "file_name": "bloomp"
+    },
+    {
+      "display_name": "Bone Goomba",
+      "file_name": "bone_goomba"
+    },
+    {
+      "display_name": "Bone Plant",
+      "file_name": "bone_plant"
+    },
+    {
+      "display_name": "Boohemoth",
+      "file_name": "boohemoth"
+    },
+    {
+      "display_name": "Brolder",
+      "file_name": "brolder"
+    },
+    {
+      "display_name": "Bulrush",
+      "file_name": "bulrush"
+    },
+    {
+      "display_name": "Burrbo",
+      "file_name": "burrbo"
+    },
+    {
+      "display_name": "Cat Bullet Bill",
+      "file_name": "cat_bullet_bill"
+    },
+    {
+      "display_name": "Cat Goomba",
+      "file_name": "cat_goomba"
+    },
+    {
+      "display_name": "Charvaargh",
+      "file_name": "charvaargh"
+    },
+    {
+      "display_name": "Chincho",
+      "file_name": "chincho"
+    },
+    {
+      "display_name": "Coin Coffer",
+      "file_name": "coin_coffer"
+    },
+    {
+      "display_name": "Condart",
+      "file_name": "condart"
+    },
+    {
+      "display_name": "Condrop",
+      "file_name": "condrop"
+    },
+    {
+      "display_name": "Conkdor",
+      "file_name": "conkdor"
+    },
+    {
+      "display_name": "Draglet",
+      "file_name": "draglet"
+    },
+    {
+      "display_name": "Dragoneel",
+      "file_name": "dragoneel"
+    },
+    {
+      "display_name": "Fake Block",
+      "file_name": "fake_block"
+    },
+    {
+      "display_name": "Fliprus",
+      "file_name": "fliprus"
+    },
+    {
+      "display_name": "Fuzzler",
+      "file_name": "fuzzler"
+    },
+    {
+      "display_name": "Gamboo",
+      "file_name": "gamboo"
+    },
+    {
+      "display_name": "Gnawsher",
+      "file_name": "gnawsher"
+    },
+    {
+      "display_name": "Goombrat",
+      "file_name": "goombrat"
+    },
+    {
+      "display_name": "Grrrol",
+      "file_name": "grrrol"
+    },
+    {
+      "display_name": "Grumblump",
+      "file_name": "grumblump"
+    },
+    {
+      "display_name": "Gushen",
+      "file_name": "gushen"
+    },
+    {
+      "display_name": "Hefty Swirlypod",
+      "file_name": "hefty_swirlypod"
+    },
+    {
+      "display_name": "Hop-Chops",
+      "file_name": "hop-chops"
+    },
+    {
+      "display_name": "Hoppo",
+      "file_name": "hoppo"
+    },
+    {
+      "display_name": "Hoppycat",
+      "file_name": "hoppycat"
+    },
+    {
+      "display_name": "Horned Ant Trooper",
+      "file_name": "horned_ant_trooper"
+    },
+    {
+      "display_name": "Inky Piranha Plant",
+      "file_name": "inky_plant"
+    },
+    {
+      "display_name": "Kerpop",
+      "file_name": "kerpop"
+    },
+    {
+      "display_name": "Komboo",
+      "file_name": "komboo"
+    },
+    {
+      "display_name": "Konk",
+      "file_name": "konk"
+    },
+    {
+      "display_name": "Madpole",
+      "file_name": "madpole"
+    },
+    {
+      "display_name": "Magmato",
+      "file_name": "magmato"
+    },
+    {
+      "display_name": "Maw-Maw",
+      "file_name": "maw-maw"
+    },
+    {
+      "display_name": "Mecha Cheep",
+      "file_name": "mecha_cheep"
+    },
+    {
+      "display_name": "Melon Piranha Plant",
+      "file_name": "melon_plant"
+    },
+    {
+      "display_name": "Missile Meg",
+      "file_name": "missile_meg"
+    },
+    {
+      "display_name": "Mumsie",
+      "file_name": "mumsie"
+    },
+    {
+      "display_name": "Noknok",
+      "file_name": "noknok"
+    },
+    {
+      "display_name": "Staircase Ogre",
+      "file_name": "ogre"
+    },
+    {
+      "display_name": "Outmaway",
+      "file_name": "outmaway"
+    },
+    {
+      "display_name": "Para-Biddybud",
+      "file_name": "para_biddybud"
+    },
+    {
+      "display_name": "Parabones",
+      "file_name": "parabones"
+    },
+    {
+      "display_name": "Peepa",
+      "file_name": "peepa"
+    },
+    {
+      "display_name": "Piranha Pod",
+      "file_name": "piranha_pod"
+    },
+    {
+      "display_name": "Pokio",
+      "file_name": "pokio"
+    },
+    {
+      "display_name": "Pokipede",
+      "file_name": "pokipede"
+    },
+    {
+      "display_name": "Prongo",
+      "file_name": "prongo"
+    },
+    {
+      "display_name": "Revver",
+      "file_name": "revver"
+    },
+    {
+      "display_name": "Robbird",
+      "file_name": "robbird"
+    },
+    {
+      "display_name": "Rrrumba",
+      "file_name": "rrrumba"
+    },
+    {
+      "display_name": "Sandmaargh",
+      "file_name": "sandmaargh"
+    },
+    {
+      "display_name": "Sherm",
+      "file_name": "sherm"
+    },
+    {
+      "display_name": "Shova",
+      "file_name": "shova"
+    },
+    {
+      "display_name": "Skedaddler",
+      "file_name": "skedaddler"
+    },
+    {
+      "display_name": "Skipsqueak",
+      "file_name": "skipsqueak"
+    },
+    {
+      "display_name": "Sluglug",
+      "file_name": "sluglug"
+    },
+    {
+      "display_name": "Smackerel",
+      "file_name": "smackerel"
+    },
+    {
+      "display_name": "Smogrin",
+      "file_name": "smogrin"
+    },
+    {
+      "display_name": "Snortoise",
+      "file_name": "snortoise"
+    },
+    {
+      "display_name": "Snow Pokey",
+      "file_name": "snow_pokey"
+    },
+    {
+      "display_name": "Spike Eel",
+      "file_name": "spike_eel"
+    },
+    {
+      "display_name": "Spiny Skipsqueak",
+      "file_name": "spiny_skipsqueak"
+    },
+    {
+      "display_name": "Splounder",
+      "file_name": "splounder"
+    },
+    {
+      "display_name": "Sproing",
+      "file_name": "sproing"
+    },
+    {
+      "display_name": "Stingby",
+      "file_name": "stingby"
+    },
+    {
+      "display_name": "Sugarstar",
+      "file_name": "sugarstar"
+    },
+    {
+      "display_name": "Swirlypod",
+      "file_name": "swirlypod"
+    },
+    {
+      "display_name": "Taily",
+      "file_name": "taily"
+    },
+    {
+      "display_name": "Tanooki Goomba",
+      "file_name": "tanooki_goomba"
+    },
+    {
+      "display_name": "Trapeetle",
+      "file_name": "trapeetle"
+    },
+    {
+      "display_name": "T-Rex",
+      "file_name": "trex"
+    },
+    {
+      "display_name": "Trompette",
+      "file_name": "trompette"
+    },
+    {
+      "display_name": "Tropical Wiggler",
+      "file_name": "tropical_wiigler"
+    },
+    {
+      "display_name": "Trottin' Piranha Plant",
+      "file_name": "trottin_plant"
+    },
+    {
+      "display_name": "Ty-Foo",
+      "file_name": "ty-foo"
+    },
+    {
+      "display_name": "Urban Stingby",
+      "file_name": "urban_stingby"
+    },
+    {
+      "display_name": "Waddlewing",
+      "file_name": "waddlewing"
+    },
+    {
+      "display_name": "Walleye",
+      "file_name": "walleye"
+    },
+    {
+      "display_name": "Wallop",
+      "file_name": "wallop"
+    },
+    {
+      "display_name": "Whohoo",
+      "file_name": "whohoo"
+    },
+    {
+      "display_name": "Wubba",
+      "file_name": "wubba"
+    },
+    {
+      "display_name": "Yoofoe",
+      "file_name": "yoofoe"
+    },
+    {
+      "display_name": "Hermity Crab",
+      "file_name": "conemkw"
+    },
+    {
+      "display_name": "Robo DK",
+      "file_name": "robodk"
+    },
+    {
+      "display_name": "Signal Bug",
+      "file_name": "signalbug"
+    },
+    {
+      "display_name": "Whamp",
+      "file_name": "whamp"
+    }
+      ]
+    },
+    {
+    "name": "Bosses",
+    "characters": [
+    {
+      "display_name": "Baron Brrr",
+      "file_name": "baron_brrr"
+    },
+    {
+      "display_name": "Big Bird",
+      "file_name": "big_bird"
+    },
+    {
+      "display_name": "Big Boo",
+      "file_name": "big_boo"
+    },
+    {
+      "display_name": "Big Bully",
+      "file_name": "big_bully"
+    },
+    {
+      "display_name": "Biokinton",
+      "file_name": "biokinton"
+    },
+    {
+      "display_name": "Boom Boom",
+      "file_name": "boom_boom"
+    },
+    {
+      "display_name": "Boomsday Machine",
+      "file_name": "boomsday"
+    },
+    {
+      "display_name": "Boss Brolder",
+      "file_name": "boss_brolder"
+    },
+    {
+      "display_name": "Boss Goomba",
+      "file_name": "boss_goomba"
+    },
+    {
+      "display_name": "Boss Sumo Bro",
+      "file_name": "boss_sumo_bro"
+    },
+    {
+      "display_name": "Bouldergeist",
+      "file_name": "bouldergeist"
+    },
+    {
+      "display_name": "Bugaboom",
+      "file_name": "bugaboom"
+    },
+    {
+      "display_name": "Castle Bowser",
+      "file_name": "castle_bowser"
+    },
+    {
+      "display_name": "Cheepskipper",
+      "file_name": "cheepskipper"
+    },
+    {
+      "display_name": "Chief Chilly",
+      "file_name": "chief_chilly"
+    },
+    {
+      "display_name": "Chill Bully",
+      "file_name": "chill_bully"
+    },
+    {
+      "display_name": "Clawgrip",
+      "file_name": "clawgrip"
+    },
+    {
+      "display_name": "Cookatiel",
+      "file_name": "cookatiel"
+    },
+    {
+      "display_name": "Digga Leg",
+      "file_name": "digga_leg"
+    },
+    {
+      "display_name": "Dino Piranha",
+      "file_name": "dino_piranha"
+    },
+    {
+      "display_name": "Dragonzamasu",
+      "file_name": "dragonzamasu"
+    },
+    {
+      "display_name": "Dry Bowser",
+      "file_name": "dry_bowser"
+    },
+    {
+      "display_name": "Eely-Mouth",
+      "file_name": "eely_mouth"
+    },
+    {
+      "display_name": "Eyerock",
+      "file_name": "eyerock"
+    },
+    {
+      "display_name": "Fiery Dino Piranha",
+      "file_name": "fire_dino_plant"
+    },
+    {
+      "display_name": "Fiery Gobblegut",
+      "file_name": "fire_gobblegut"
+    },
+    {
+      "display_name": "Fryguy",
+      "file_name": "fryguy"
+    },
+    {
+      "display_name": "Fury Bowser",
+      "file_name": "fury_bowser"
+    },
+    {
+      "display_name": "Glamdozer",
+      "file_name": "glamdozer"
+    },
+    {
+      "display_name": "Gobblegut",
+      "file_name": "gobblegut"
+    },
+    {
+      "display_name": "Goomboss",
+      "file_name": "goomboss"
+    },
+    {
+      "display_name": "Gooper Blooper",
+      "file_name": "gooper"
+    },
+    {
+      "display_name": "Hariet",
+      "file_name": "hariet"
+    },
+    {
+      "display_name": "King Hisstocrat",
+      "file_name": "hisstocrat"
+    },
+    {
+      "display_name": "Hiyoihoi",
+      "file_name": "hiyoihoi"
+    },
+    {
+      "display_name": "Iggy Koopa",
+      "file_name": "iggy"
+    },
+    {
+      "display_name": "Kamella",
+      "file_name": "kamella"
+    },
+    {
+      "display_name": "King Bob-Omb",
+      "file_name": "king_bob_omb"
+    },
+    {
+      "display_name": "King Ka-Thunk",
+      "file_name": "king_ka_thunk"
+    },
+    {
+      "display_name": "King Kaliente",
+      "file_name": "king_kaliente"
+    },
+    {
+      "display_name": "King Lakitu",
+      "file_name": "king_lakitu"
+    },
+    {
+      "display_name": "King Whomp",
+      "file_name": "king_whomp"
+    },
+    {
+      "display_name": "Kingfin",
+      "file_name": "kingfin"
+    },
+    {
+      "display_name": "King Totomesu",
+      "file_name": "kingtotomesu"
+    },
+    {
+      "display_name": "Knucklotec",
+      "file_name": "knucklotec"
+    },
+    {
+      "display_name": "Lakithunder",
+      "file_name": "lakithunder"
+    },
+    {
+      "display_name": "Mollusque-Lanceur",
+      "file_name": "lanceur"
+    },
+    {
+      "display_name": "Larry Koopa",
+      "file_name": "larry"
+    },
+    {
+      "display_name": "Lemmy Koopa",
+      "file_name": "lemmy"
+    },
+    {
+      "display_name": "Ludwig",
+      "file_name": "ludwig"
+    },
+    {
+      "display_name": "Madame Broode",
+      "file_name": "madame_broode"
+    },
+    {
+      "display_name": "Major Burrows",
+      "file_name": "major_burrows"
+    },
+    {
+      "display_name": "Mandibug Stack",
+      "file_name": "mandibug_stack"
+    },
+    {
+      "display_name": "Mask Gate",
+      "file_name": "mask_gate"
+    },
+    {
+      "display_name": "Mecha Bowser",
+      "file_name": "mecha_bowser"
+    },
+    {
+      "display_name": "Mechawiggler",
+      "file_name": "mechawiggler"
+    },
+    {
+      "display_name": "Megahammer",
+      "file_name": "megahammer"
+    },
+    {
+      "display_name": "Megaleg",
+      "file_name": "megaleg"
+    },
+    {
+      "display_name": "Meowser",
+      "file_name": "meowser"
+    },
+    {
+      "display_name": "Queen Hisstocrat",
+      "file_name": "misstocrat"
+    },
+    {
+      "display_name": "Monty Mole",
+      "file_name": "monty_mole_boss"
+    },
+    {
+      "display_name": "Monty Tank",
+      "file_name": "monty_tank"
+    },
+    {
+      "display_name": "Morton Koopa",
+      "file_name": "morton"
+    },
+    {
+      "display_name": "Motley Bossblob",
+      "file_name": "motley_bossblob"
+    },
+    {
+      "display_name": "Mouser",
+      "file_name": "mouser"
+    },
+    {
+      "display_name": "Mummipokey",
+      "file_name": "mummipokey"
+    },
+    {
+      "display_name": "Octopus",
+      "file_name": "octopus"
+    },
+    {
+      "display_name": "Peewee Piranha",
+      "file_name": "peewee_piranha"
+    },
+    {
+      "display_name": "Phantamanta",
+      "file_name": "phantamanta"
+    },
+    {
+      "display_name": "Plungelo",
+      "file_name": "plungelo"
+    },
+    {
+      "display_name": "Pom Pom",
+      "file_name": "pom_pom"
+    },
+    {
+      "display_name": "Prince Bully",
+      "file_name": "prince_bully"
+    },
+    {
+      "display_name": "Prince Pikante",
+      "file_name": "prince_pikante"
+    },
+    {
+      "display_name": "Polluted Piranha",
+      "file_name": "proto_piranha"
+    },
+    {
+      "display_name": "Rango",
+      "file_name": "rango"
+    },
+    {
+      "display_name": "Robirdo",
+      "file_name": "robirdo"
+    },
+    {
+      "display_name": "RoboBrood",
+      "file_name": "robobrood"
+    },
+    {
+      "display_name": "Rollodillo",
+      "file_name": "rollodillo"
+    },
+    {
+      "display_name": "Roy Koopa",
+      "file_name": "roy"
+    },
+    {
+      "display_name": "Ruined Dragon",
+      "file_name": "ruined_dragon"
+    },
+    {
+      "display_name": "Sewer Rat",
+      "file_name": "sewer_rat"
+    },
+    {
+      "display_name": "Shadow Mario",
+      "file_name": "shadow_mario"
+    },
+    {
+      "display_name": "Sorbetti",
+      "file_name": "sorbetti"
+    },
+    {
+      "display_name": "Spewart",
+      "file_name": "spewart"
+    },
+    {
+      "display_name": "Squizzard",
+      "file_name": "squizzard"
+    },
+    {
+      "display_name": "Tarantox",
+      "file_name": "tarantox"
+    },
+    {
+      "display_name": "Tatanga",
+      "file_name": "tatanga"
+    },
+    {
+      "display_name": "Three Little Pigheads",
+      "file_name": "three_pigs"
+    },
+    {
+      "display_name": "Topmaniac",
+      "file_name": "topmaniac"
+    },
+    {
+      "display_name": "Topper",
+      "file_name": "topper"
+    },
+    {
+      "display_name": "Torkdrift",
+      "file_name": "torkdrift"
+    },
+    {
+      "display_name": "Tryclyde",
+      "file_name": "tryclyde"
+    },
+    {
+      "display_name": "Undergrunt Gunner",
+      "file_name": "undergrunt_gunner"
+    },
+    {
+      "display_name": "Wart",
+      "file_name": "wart"
+    },
+    {
+      "display_name": "Wendy O. Koopa",
+      "file_name": "wendy"
+    },
+    {
+      "display_name": "Wiggler",
+      "file_name": "wiggler_boss"
+    },
+    {
+      "display_name": "Witch",
+      "file_name": "witch"
+    },
+    {
+      "display_name": "Reznor",
+      "file_name": "reznor"
+    },
+    {
+      "display_name": "Yoofoe",
+      "file_name": "yoofoe"
+    }
+      ]
+    }
   ],
+  "multi_subseries_characters": [
+  {
+  }
+  ]
 }
