@@ -1,0 +1,29 @@
+{
+  "pack_display_name": "Celeste",
+  "uncategorized": [
+    {
+      "display_name": "Badeline",
+      "file_name": "badeline"
+    },
+    {
+      "display_name": "The Bird",
+      "file_name": "bird"
+    },
+    {
+      "display_name": "Granny",
+      "file_name": "granny"
+    },
+    {
+      "display_name": "Madeline",
+      "file_name": "madeline"
+    },
+    {
+      "display_name": "Mount Celeste",
+      "file_name": "mount_celeste"
+    },
+    {
+      "display_name": "Mr. Oshiro",
+      "file_name": "oshiro"
+    },
+  ],
+}

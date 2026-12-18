@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://bgmowxhxcvxy4"]
+
+[ext_resource type="Script" uid="uid://bc0x74bmbcupe" path="res://enable_disable.gd" id="1_035r5"]
+[ext_resource type="Script" uid="uid://b51a4eklm610i" path="res://go_to_board_button.gd" id="2_2001y"]
+[ext_resource type="Script" uid="uid://blobseqblqapn" path="res://enable_all.gd" id="3_ad2il"]
+[ext_resource type="Script" uid="uid://bmebrro45phrh" path="res://disable_all.gd" id="4_0ucwc"]
+
+[node name="Main" type="Control" unique_id=695436389]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ScrollContainer" type="ScrollContainer" parent="." unique_id=1651232235]
+layout_mode = 0
+offset_left = 25.0
+offset_top = 25.0
+offset_right = 1099.0
+offset_bottom = 525.0
+
+[node name="MarginContainer" type="MarginContainer" parent="ScrollContainer" unique_id=139700810]
+layout_mode = 2
+theme_override_constants/margin_bottom = 30
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ScrollContainer/MarginContainer" unique_id=2094394345]
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+theme_override_constants/separation = 12
+alignment = 2
+script = ExtResource("1_035r5")
+
+[node name="GoToBoard" type="Button" parent="." unique_id=541999947]
+layout_mode = 0
+offset_left = 25.0
+offset_top = 535.0
+offset_right = 126.0
+offset_bottom = 566.0
+text = "Go to Board"
+script = ExtResource("2_2001y")
+
+[node name="EnableAll" type="Button" parent="." unique_id=1519146125]
+layout_mode = 0
+offset_left = 140.0
+offset_top = 535.0
+offset_right = 241.0
+offset_bottom = 566.0
+text = "Enable All"
+script = ExtResource("3_ad2il")
+
+[node name="DisableAll" type="Button" parent="." unique_id=1362648668]
+layout_mode = 0
+offset_left = 255.0
+offset_top = 535.0
+offset_right = 356.0
+offset_bottom = 566.0
+text = "Disable All"
+script = ExtResource("4_0ucwc")

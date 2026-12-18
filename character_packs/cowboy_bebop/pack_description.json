@@ -1,0 +1,25 @@
+{
+  "pack_display_name": "Cowboy Bebop",
+  "uncategorized": [
+    {
+      "display_name": "Spike Spiegel",
+      "file_name": "spike_spiegel",
+    },
+    {
+      "display_name": "Ed",
+      "file_name": "ed"
+    },
+    {
+      "display_name": "Ein",
+      "file_name": "ein"
+    },
+    {
+      "display_name": "Faye Valentine",
+      "file_name": "faye_valentine"
+    },
+    {
+      "display_name": "Jet Black",
+      "file_name": "jet_black"
+    },
+  ],
+}

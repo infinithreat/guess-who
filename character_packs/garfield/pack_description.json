@@ -1,0 +1,33 @@
+    {
+  "pack_display_name": "Garfield",
+  "uncategorized": [
+    {
+      "display_name": "Arlene",
+      "file_name": "arlene"
+    },
+    {
+      "display_name": "Garfield",
+      "file_name": "garfield"
+    },
+    {
+      "display_name": "Jon Arbuckle",
+      "file_name": "jon_arbuckle"
+    },
+    {
+      "display_name": "Liz Wilson",
+      "file_name": "liz_wilson"
+    },
+    {
+      "display_name": "Nermal",
+      "file_name": "nermal"
+    },
+    {
+      "display_name": "Odie",
+      "file_name": "odie"
+    },
+    {
+      "display_name": "Pooky",
+      "file_name": "pooky"
+    },
+  ],
+}

@@ -1,0 +1,37 @@
+    {
+  "pack_display_name": "Smiling Friends",
+  "uncategorized": [
+    {
+      "display_name": "Allan",
+      "file_name": "allan"
+    },
+    {
+      "display_name": "Charlie",
+      "file_name": "charlie"
+    },
+    {
+      "display_name": "Glep",
+      "file_name": "glep"
+    },
+    {
+      "display_name": "Gwimbly",
+      "file_name": "gwimbly"
+    },
+    {
+      "display_name": "Mr. Boss",
+      "file_name": "mr_boss"
+    },
+    {
+      "display_name": "Mr. Frog",
+      "file_name": "mr_frog"
+    },
+    {
+      "display_name": "Pim",
+      "file_name": "pim"
+    },
+    {
+      "display_name": "Shrimp",
+      "file_name": "shrimp"
+    },
+  ],
+}

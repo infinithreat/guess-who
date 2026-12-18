@@ -1,0 +1,89 @@
+{
+  "pack_display_name": "Undertale",
+  "uncategorized": [
+	{
+	  "display_name": "Alphys",
+	  "file_name": "alphys"
+	},
+	{
+	  "display_name": "Annoying Dog",
+	  "file_name": "annoying_dog"
+	},
+	{
+	  "display_name": "Asgore",
+	  "file_name": "asgore"
+	},
+	{
+	  "display_name": "Asriel",
+	  "file_name": "asriel"
+	},
+	{
+	  "display_name": "Bird That Carries You Over A Disproportionately Small Gap",
+	  "file_name": "bird"
+	},
+	{
+	  "display_name": "Chara",
+	  "file_name": "chara"
+	},
+	{
+	  "display_name": "Dummy",
+	  "file_name": "dummy"
+	},
+	{
+	  "display_name": "Flowey",
+	  "file_name": "flowey"
+	},
+	{
+	  "display_name": "Frisk",
+	  "file_name": "frisk"
+	},
+	{
+	  "display_name": "Mad Dummy",
+	  "file_name": "mad_dummy"
+	},
+	{
+	  "display_name": "Mettaton",
+	  "file_name": "mettaton"
+	},
+	{
+	  "display_name": "Mettaton EX",
+	  "file_name": "mettaton_ex"
+	},
+	{
+	  "display_name": "Monster Kid",
+	  "file_name": "monster_kid"
+	},
+	{
+	  "display_name": "Muffet",
+	  "file_name": "muffet"
+	},
+	{
+	  "display_name": "Napstablook",
+	  "file_name": "napstablook"
+	},
+	{
+	  "display_name": "Papyrus",
+	  "file_name": "papyrus"
+	},
+	{
+	  "display_name": "Sans",
+	  "file_name": "sans"
+	},
+	{
+	  "display_name": "Temmie",
+	  "file_name": "temmie"
+	},
+	{
+	  "display_name": "Toriel",
+	  "file_name": "toriel"
+	},
+	{
+	  "display_name": "Undyne",
+	  "file_name": "undyne"
+	},
+	{
+	  "display_name": "W. D. Gaster",
+	  "file_name": "gaster"
+	},
+  ],
+}

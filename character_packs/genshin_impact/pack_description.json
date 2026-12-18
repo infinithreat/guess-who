@@ -1,0 +1,454 @@
+{
+    "pack_display_name": "Genshin Impact",
+    "uncategorized": [
+        {
+            "display_name": "Aether",
+            "file_name": "aether",
+        },
+        {
+            "display_name": "Aino",
+            "file_name": "aino"
+        },
+        {
+            "display_name": "Albedo",
+            "file_name": "albedo"
+        },
+        {
+            "display_name": "Alhaitham",
+            "file_name": "alhaitham"
+        },
+        {
+            "display_name": "Amber",
+            "file_name": "amber"
+        },
+        {
+            "display_name": "Arataki Itto",
+            "file_name": "arataki_itto"
+        },
+        {
+            "display_name": "Arlecchino",
+            "file_name": "arlecchino"
+        },
+        {
+            "display_name": "Baizhu",
+            "file_name": "baizhu"
+        },
+        {
+            "display_name": "Barbara",
+            "file_name": "barbara"
+        },
+        {
+            "display_name": "Beidou",
+            "file_name": "beidou"
+        },
+        {
+            "display_name": "Bennet",
+            "file_name": "bennet"
+        },
+        {
+            "display_name": "Candace",
+            "file_name": "candace"
+        },
+        {
+            "display_name": "Charlotte",
+            "file_name": "charlotte"
+        },
+        {
+            "display_name": "Chasca",
+            "file_name": "chasca"
+        },
+        {
+            "display_name": "Chevreuse",
+            "file_name": "chevreuse"
+        },
+        {
+            "display_name": "Chiori",
+            "file_name": "chiori"
+        },
+        {
+            "display_name": "Chongyun",
+            "file_name": "chongyun"
+        },
+        {
+            "display_name": "Citlali",
+            "file_name": "citlali"
+        },
+        {
+            "display_name": "Clorinde",
+            "file_name": "clorinde"
+        },
+        {
+            "display_name": "Collei",
+            "file_name": "collei"
+        },
+        {
+            "display_name": "Columbina",
+            "file_name": "columbina"
+        },
+        {
+            "display_name": "Cyno",
+            "file_name": "cyno"
+        },
+        {
+            "display_name": "Dahlia",
+            "file_name": "dahlia"
+        },
+        {
+            "display_name": "Dehya",
+            "file_name": "dehya"
+        },
+        {
+            "display_name": "Diluc",
+            "file_name": "diluc"
+        },
+        {
+            "display_name": "Diona",
+            "file_name": "diona"
+        },
+        {
+            "display_name": "Dori",
+            "file_name": "dori"
+        },
+        {
+            "display_name": "Durin",
+            "file_name": "durin"
+        },
+        {
+            "display_name": "Emilie",
+            "file_name": "emilie"
+        },
+        {
+            "display_name": "Escoffier",
+            "file_name": "escoffier"
+        },
+        {
+            "display_name": "Eula",
+            "file_name": "eula"
+        },
+        {
+            "display_name": "Faruzan",
+            "file_name": "faruzan"
+        },
+        {
+            "display_name": "Fischl",
+            "file_name": "fischl"
+        },
+        {
+            "display_name": "Flins",
+            "file_name": "flins"
+        },
+        {
+            "display_name": "Freminet",
+            "file_name": "freminet"
+        },
+        {
+            "display_name": "Furina",
+            "file_name": "furina"
+        },
+        {
+            "display_name": "Gaming",
+            "file_name": "gaming"
+        },
+        {
+            "display_name": "Ganyu",
+            "file_name": "ganyu"
+        },
+        {
+            "display_name": "Gorou",
+            "file_name": "gorou"
+        },
+        {
+            "display_name": "Hu Tao",
+            "file_name": "hu_tao"
+        },
+        {
+            "display_name": "Iansan",
+            "file_name": "iansan"
+        },
+        {
+            "display_name": "Ifa",
+            "file_name": "ifa"
+        },
+        {
+            "display_name": "Illuga",
+            "file_name": "illuga"
+        },
+        {
+            "display_name": "Ineffa",
+            "file_name": "ineffa"
+        },
+        {
+            "display_name": "Jahoda",
+            "file_name": "jahoda"
+        },
+        {
+            "display_name": "Jean",
+            "file_name": "jean"
+        },
+        {
+            "display_name": "Kachina",
+            "file_name": "kachina"
+        },
+        {
+            "display_name": "Kaedehara Kazuha",
+            "file_name": "kaedehara_kazuha"
+        },
+        {
+            "display_name": "Kaeya",
+            "file_name": "kaeya"
+        },
+        {
+            "display_name": "Kamisato Ayaka",
+            "file_name": "kamisato_ayaka"
+        },
+        {
+            "display_name": "Kamisato Ayato",
+            "file_name": "kamisato_ayato"
+        },
+        {
+            "display_name": "Kaveh",
+            "file_name": "kaveh"
+        },
+        {
+            "display_name": "Keqing",
+            "file_name": "keqing"
+        },
+        {
+            "display_name": "Kinich",
+            "file_name": "kinich"
+        },
+        {
+            "display_name": "Kirara",
+            "file_name": "kirara"
+        },
+        {
+            "display_name": "Klee",
+            "file_name": "klee"
+        },
+        {
+            "display_name": "Kujou Sara",
+            "file_name": "kujou_sara"
+        },
+        {
+            "display_name": "Kuki Shinobu",
+            "file_name": "kuki_shinobu"
+        },
+        {
+            "display_name": "Lan Yan",
+            "file_name": "lan_yan"
+        },
+        {
+            "display_name": "Lauma",
+            "file_name": "lauma"
+        },
+        {
+            "display_name": "Layla",
+            "file_name": "layla"
+        },
+        {
+            "display_name": "Lisa",
+            "file_name": "lisa"
+        },
+        {
+            "display_name": "Lumine",
+            "file_name": "lumine"
+        },
+        {
+            "display_name": "Lynette",
+            "file_name": "lynette"
+        },
+        {
+            "display_name": "Lyney",
+            "file_name": "lyney"
+        },
+        {
+            "display_name": "Mavuika",
+            "file_name": "mavuika"
+        },
+        {
+            "display_name": "Mika",
+            "file_name": "mika"
+        },
+        {
+            "display_name": "Mona",
+            "file_name": "mona"
+        },
+        {
+            "display_name": "Mualani",
+            "file_name": "mualani"
+        },
+        {
+            "display_name": "Nahida",
+            "file_name": "nahida"
+        },
+        {
+            "display_name": "Navia",
+            "file_name": "navia"
+        },
+        {
+            "display_name": "Nefer",
+            "file_name": "nefer"
+        },
+        {
+            "display_name": "Neuvillette",
+            "file_name": "neuvillette"
+        },
+        {
+            "display_name": "Nilou",
+            "file_name": "nilou"
+        },
+        {
+            "display_name": "Ningguang",
+            "file_name": "ningguang"
+        },
+        {
+            "display_name": "Noelle",
+            "file_name": "noelle"
+        },
+        {
+            "display_name": "Ororon",
+            "file_name": "ororon"
+        },
+        {
+            "display_name": "Paimon",
+            "file_name": "paimon"
+        },
+        {
+            "display_name": "Qiqi",
+            "file_name": "qiqi"
+        },
+        {
+            "display_name": "Raiden Shogun",
+            "file_name": "raiden_shogun"
+        },
+        {
+            "display_name": "Razor",
+            "file_name": "razor"
+        },
+        {
+            "display_name": "Rosaria",
+            "file_name": "rosaria"
+        },
+        {
+            "display_name": "Sangonomiya Kokomi",
+            "file_name": "sangonomiya_kokomi"
+        },
+        {
+            "display_name": "Sayu",
+            "file_name": "sayu"
+        },
+        {
+            "display_name": "Sethos",
+            "file_name": "sethos"
+        },
+        {
+            "display_name": "Shenhe",
+            "file_name": "shenhe"
+        },
+        {
+            "display_name": "Shikanoin Heizou",
+            "file_name": "shikanoin_heizou"
+        },
+        {
+            "display_name": "Sigewinne",
+            "file_name": "sigewinne"
+        },
+        {
+            "display_name": "Skirk",
+            "file_name": "skirk"
+        },
+        {
+            "display_name": "Sucrose",
+            "file_name": "sucrose"
+        },
+        {
+            "display_name": "Childe",
+            "file_name": "tartaglia"
+        },
+        {
+            "display_name": "Thoma",
+            "file_name": "thoma"
+        },
+        {
+            "display_name": "Tighnari",
+            "file_name": "tighnari"
+        },
+        {
+            "display_name": "Varesa",
+            "file_name": "varesa"
+        },
+        {
+            "display_name": "Venti",
+            "file_name": "venti"
+        },
+        {
+            "display_name": "Wanderer",
+            "file_name": "wanderer"
+        },
+        {
+            "display_name": "Wriothesley",
+            "file_name": "wriothesley"
+        },
+        {
+            "display_name": "Xiangling",
+            "file_name": "xiangling"
+        },
+        {
+            "display_name": "Xianyun",
+            "file_name": "xianyun"
+        },
+        {
+            "display_name": "Xiao",
+            "file_name": "xiao"
+        },
+        {
+            "display_name": "Xilonen",
+            "file_name": "xilonen"
+        },
+        {
+            "display_name": "Xingqiu",
+            "file_name": "xingqiu"
+        },
+        {
+            "display_name": "Xinyan",
+            "file_name": "xinyan"
+        },
+        {
+            "display_name": "Yae Miko",
+            "file_name": "yae_miko"
+        },
+        {
+            "display_name": "Yanfei",
+            "file_name": "yanfei"
+        },
+        {
+            "display_name": "Yaoyao",
+            "file_name": "yaoyao"
+        },
+        {
+            "display_name": "Yelan",
+            "file_name": "yelan"
+        },
+        {
+            "display_name": "Yoimiya",
+            "file_name": "yoimiya"
+        },
+        {
+            "display_name": "Yumemizuki Mizuki",
+            "file_name": "yumemizuki_mizuki"
+        },
+        {
+            "display_name": "Yun Jin",
+            "file_name": "yun_jin"
+        },
+        {
+            "display_name": "Zhongli",
+            "file_name": "zhongli"
+        },
+        {
+            "display_name": "Zibai",
+            "file_name": "zibai"
+        }
+
+    ]
+}

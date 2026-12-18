@@ -1,0 +1,280 @@
+{
+  "pack_display_name": "Danganronpa",
+  "uncategorized": [
+	{
+	  "display_name": "Monokuma",
+	  "file_name": "monokuma"
+	},
+  ],
+  "subpacks": [
+	{
+	  "name": "Trigger Happy Havoc",
+	  "characters": [
+	  {
+		"display_name": "Makoto Naegi",
+		"file_name": "makoto_naegi"
+	  },
+	  {
+		"display_name": "Sayaka Maizono",
+		"file_name": "sayaka_maizono"
+	  },
+	  {
+		"display_name": "Leon Kuwata",
+		"file_name": "leon_kuwata"
+	  },
+	  {
+		"display_name": "Chihiro Fujisaki",
+		"file_name": "chihiro_fujisaki"
+	  },
+	  {
+		"display_name": "Mondo Owada",
+		"file_name": "mondo_owada"
+	  },
+	  {
+		"display_name": "Kiyotaka Ishimaru",
+		"file_name": "kiyotaka_ishimaru"
+	  },
+	  {
+		"display_name": "Junko Enoshima",
+		"file_name": "junko_enoshima"
+	  },
+	  {
+		"display_name": "Hifumi Yamada",
+		"file_name": "hifumi_yamada"
+	  },
+	  {
+		"display_name": "Celestia Ludenberg",
+		"file_name": "celestia_ludenberg"
+	  },
+	  {
+		"display_name": "Sakura Ogami",
+		"file_name": "sakura_ogami"
+	  },
+	  {
+		"display_name": "Kyoko Kirigiri",
+		"file_name": "kyoko_kirigiri"
+	  },
+	  {
+		"display_name": "Aoi Asahina",
+		"file_name": "aoi_asahina"
+	  },
+	  {
+		"display_name": "Yasuhiro Hagakure",
+		"file_name": "yasuhiro_hagakure"
+	  },
+	  {
+		"display_name": "Toko Fukawa",
+		"file_name": "toko_fukawa"
+	  },
+	  {
+	  "display_name": "Byakuya Togami",
+	  "file_name": "byakuya_togami"
+	  }
+	 ]
+	},
+	{
+	  "name": "Goodbye Despair",
+	  "characters": [
+	  {
+		"display_name": "Usami",
+		"file_name": "usami"
+	  },
+	  {
+		"display_name": "Hajime Hinata",
+		"file_name": "hajime_hinata"
+	  },
+	  {
+		"display_name": "Ultimate Imposter",
+		"file_name": "ultimate_imposter"
+	  },
+	  {
+		"display_name": "Teruteru Hanamura",
+		"file_name": "teruteru_hanamura"
+	  },
+	  {
+		"display_name": "Mahiru Koizumi",
+		"file_name": "mahiru_koizumi"
+	  },
+	  {
+		"display_name": "Peko Pekoyama",
+		"file_name": "peko_pekoyama"
+	  },
+	  {
+		"display_name": "Ibuki Mioda",
+		"file_name": "ibuki_mioda"
+	  },
+	  {
+		"display_name": "Hiyoko Saionji",
+		"file_name": "hiyoko_saionji"
+	  },
+	  {
+		"display_name": "Nekomaru Nidai",
+		"file_name": "nekomaru_nidai"
+	  },
+	  {
+		"display_name": "Gundham Tanaka",
+		"file_name": "gundham_tanaka"
+	  },
+	  {
+		"display_name": "Nagito Komaeda",
+		"file_name": "nagito_komaeda"
+	  },
+	  {
+		"display_name": "Chiaki Nanami",
+		"file_name": "chiaki_nanami"
+	  },
+	  {
+		"display_name": "Kazuichi Soda",
+		"file_name": "kazuichi_soda"
+	  },
+	  {
+		"display_name": "Sonia Nevermind",
+		"file_name": "sonia_nevermind"
+	  },
+	  {
+		"display_name": "Mikan Tsumiki",
+		"file_name": "mikan_tsumiki"
+	  },
+	  {
+		"display_name": "Akane Owari",
+		"file_name": "akane_owari"
+	  },
+	  {
+		"display_name": "Fuyuhiko Kuzuryu",
+		"file_name": "fuyuhiko_kuzuryu"
+	  },
+	]
+  },
+  {
+  "name": "Ultra Despair Girls",
+  "characters" : [
+	  {
+		"display_name": "Komaru Naegi",
+		"file_name": "komaru_naegi"
+	  },
+	  {
+		"display_name": "Masaru Daimon",
+		"file_name": "masaru_daimon"
+	  },
+	  {
+		"display_name": "Jataro Kemuri",
+		"file_name": "jataro_kemuri"
+	  },
+	  {
+		"display_name": "Kotoko Utsugi",
+		"file_name": "kotoko_utsugi"
+	  },
+	  {
+		"display_name": "Nagisa Shingetsu",
+		"file_name": "nagisa_shingetsu"
+	  },
+	  {
+		"display_name": "Monaca Towa",
+		"file_name": "monaca_towa"
+	  },
+	  {
+		"display_name": "Toko Fukawa",
+		"file_name": "toko_fukawa"
+	  }
+	]
+  },
+  {
+	"name": "Killing Harmony",
+	"characters": [
+	  {
+		"display_name": "Shuichi Saihara",
+		"file_name": "shuichi_saihara"
+	  },
+	  {
+		"display_name": "Kaede Akamatsu",
+		"file_name": "kaede_akamatsu"
+	  },
+	  {
+		"display_name": "Rantaro Amami",
+		"file_name": "rantaro_amami"
+	  },
+	  {
+		"display_name": "Kirumi Tojo",
+		"file_name": "kirumi_tojo"
+	  },
+	  {
+		"display_name": "Tenko Chabashira",
+		"file_name": "tenko_chabashira"
+	  },
+	  {
+		"display_name": "Korekiyo Shinguji",
+		"file_name": "korekiyo_shinguji"
+	  },
+	  {
+		"display_name": "Gonta Gokuhara",
+		"file_name": "gonta_gokuhara"
+	  },
+	  {
+		"display_name": "Kokichi Oma",
+		"file_name": "kokichi_oma"
+	  },
+	  {
+		"display_name": "Kaito Momota",
+		"file_name": "kaito_momota"
+	  },
+	  {
+		"display_name": "K1-B0",
+		"file_name": "k1b0"
+	  },
+	  {
+		"display_name": "Himiko Yumeno",
+		"file_name": "himiko_yumeno"
+	  },
+	  {
+		"display_name": "Maki Harukawa",
+		"file_name": "maki_harukawa"
+	  },
+	  {
+		"display_name": "Monokid",
+		"file_name": "monokid"
+	  },
+	  {
+		"display_name": "Monosuke",
+		"file_name": "monosuke"
+	  },
+	  {
+		"display_name": "Monodam",
+		"file_name": "monodam"
+	  },
+	  {
+		"display_name": "Monophanie",
+		"file_name": "monophanie"
+	  },
+	  {
+		"display_name": "Monotaro",
+		"file_name": "monotaro"
+	  },
+	  {
+		"display_name": "Ryoma Hoshi",
+		"file_name": "ryoma_hoshi"
+	  },
+	  {
+		"display_name": "Angie Yonaga",
+		"file_name": "angie_yonaga"
+	  },
+	  {
+		"display_name": "Miu Iruma",
+		"file_name": "miu_iruma"
+	  },
+	  {
+		"display_name": "Tsumugi Shirogane",
+		"file_name": "tsumugi_shirogane"
+	  },
+	 ],
+	}
+  ],
+  "multi_subpack_characters": [
+	{
+	  "name": "Toko Fukawa",
+	  "subpacks": [
+		"Trigger Happy Havoc",
+		"Ultra Despair Girls"
+	  ]
+	}
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "pack_display_name": "Team Fortress 2",
+  "uncategorized": [
+    {
+      "display_name": "Scout",
+      "file_name": "scout"
+    },
+    {
+      "display_name": "Spy",
+      "file_name": "spy"
+    },
+    {
+      "display_name": "Medic",
+      "file_name": "medic"
+    },
+    {
+      "display_name": "Heavy",
+      "file_name": "heavy"
+    },
+    {
+      "display_name": "Demoman",
+      "file_name": "demoman"
+    },
+    {
+      "display_name": "Soldier",
+      "file_name": "soldier"
+    },
+    {
+      "display_name": "Sniper",
+      "file_name": "sniper"
+    },
+    {
+      "display_name": "Pyro",
+      "file_name": "pyro"
+    },
+    {
+      "display_name": "Engineer",
+      "file_name": "engineer"
+    },
+  ]
+}

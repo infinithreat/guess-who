@@ -1,0 +1,47 @@
+{
+  "pack_display_name": "LeBron James",
+  "uncategorized": [
+    {
+        "display_name": "LeBron James",
+        "file_name": "lebron_james",
+        "pack_display_override": "The GOAT"
+    },
+    {
+      "display_name": "The Pompeii",
+      "file_name": "pompeii"
+    },
+    {
+      "display_name": "A long day",
+      "file_name": "a_long_day"
+    },
+    {
+      "display_name": "The bomb bay",
+      "file_name": "bomb_bay"
+    },
+    {
+      "display_name": "The Broadway",
+      "file_name": "broadway"
+    },
+    {
+      "display_name": "The Bronze Age",
+      "file_name": "bronze_age"
+    },
+    {
+      "display_name": "Gerard Way",
+      "file_name": "gerard_way"
+    },
+    {
+      "display_name": "The Bronx Bay",
+      "file_name": "pelham_bay"
+    },
+    {
+        "display_name": "The prawn bay",
+        "file_name": "prawn_bay",
+        "series_display_override" : "Subnautica",
+    },
+    {
+      "display_name": "Salon Jade",
+      "file_name": "salon_jade"
+    },
+  ],
+}

@@ -1,0 +1,70 @@
+{
+  "pack_display_name": "The Muppets",
+  "uncategorized": [
+    {
+      "display_name": "Animal",
+      "file_name": "animal"
+    },
+    {
+      "display_name": "Beaker",
+      "file_name": "beaker"
+    },
+    {
+      "display_name": "Dr. Bunsen Honeydew",
+      "file_name": "dr_bunsen_honeydew"
+    },
+    {
+      "display_name": "Fozzie Bear",
+      "file_name": "fozzie_bear"
+    },
+    {
+      "display_name": "Gonzo The Great",
+      "file_name": "gonzo_the_great"
+    },
+    {
+      "display_name": "Kermit The Frog",
+      "file_name": "kermit_the_frog"
+    },
+    {
+      "display_name": "Miss Piggy",
+      "file_name": "miss_piggy"
+    },
+    {
+      "display_name": "Pepe The King Prawn",
+      "file_name": "pepe_the_king_prawn"
+    },
+    {
+      "display_name": "Rizzo The Rat",
+      "file_name": "rizzo_the_rat"
+    },
+    {
+      "display_name": "Rowlf The Dog",
+      "file_name": "rowlf_the_dog"
+    },
+    {
+      "display_name": "Sam Eagle",
+      "file_name": "sam_eagle"
+    },
+    {
+      "display_name": "Scooter",
+      "file_name": "scooter"
+    },
+    {
+      "display_name": "Statler",
+      "file_name": "statler"
+    },
+    {
+      "display_name": "The Swedish Chef",
+      "file_name": "the_swedish_chef"
+    },
+    {
+      "display_name": "Waldorf",
+      "file_name": "waldorf"
+    },
+    {
+      "display_name": "Walter",
+      "file_name": "walter"
+    }
+
+  ]
+}

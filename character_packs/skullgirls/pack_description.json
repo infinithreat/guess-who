@@ -1,0 +1,73 @@
+{
+  "pack_display_name": "Skullgirls",
+  "uncategorized": [
+    {
+      "display_name": "Annie",
+      "file_name": "annie"
+    },
+    {
+      "display_name": "Beowulf",
+      "file_name": "beowulf"
+    },
+    {
+      "display_name": "Big Band",
+      "file_name": "big_band"
+    },
+    {
+      "display_name": "Black Dahlia",
+      "file_name": "black_dahlia"
+    },
+    {
+      "display_name": "Cerebella",
+      "file_name": "cerebella"
+    },
+    {
+      "display_name": "Double",
+      "file_name": "double"
+    },
+    {
+      "display_name": "Eliza",
+      "file_name": "eliza"
+    },
+    {
+      "display_name": "Filia",
+      "file_name": "filia"
+    },
+    {
+      "display_name": "Fukua",
+      "file_name": "fukua"
+    },
+    {
+      "display_name": "Marie",
+      "file_name": "marie"
+    },
+    {
+      "display_name": "Ms. Fortune",
+      "file_name": "ms_fortune"
+    },
+    {
+      "display_name": "Parasoul",
+      "file_name": "parasoul"
+    },
+    {
+      "display_name": "Peacock",
+      "file_name": "peacock"
+    },
+    {
+      "display_name": "Robo-Fortune",
+      "file_name": "robo_fortune"
+    },
+    {
+      "display_name": "Squigly",
+      "file_name": "squigly"
+    },
+    {
+      "display_name": "Umbrella",
+      "file_name": "umbrella"
+    },
+    {
+      "display_name": "Valentine",
+      "file_name": "valentine"
+    },
+  ],
+}

@@ -1,0 +1,53 @@
+{
+  "pack_display_name": "Apothecary Diaries",
+  "uncategorized": [
+    {
+      "display_name": "Ah-Duo",
+      "file_name": "ah_duo"
+    },
+    {
+      "display_name": "Gaoshun",
+      "file_name": "gaoshun"
+    },
+    {
+      "display_name": "Gyokuyou",
+      "file_name": "gyokuyou"
+    },
+    {
+      "display_name": "Jinshi",
+      "file_name": "jinshi"
+    },
+    {
+      "display_name": "Lakan",
+      "file_name": "lakan"
+    },
+    {
+      "display_name": "Lihaku",
+      "file_name": "lihaku"
+    },
+    {
+      "display_name": "Lihua",
+      "file_name": "lihua"
+    },
+    {
+      "display_name": "Loulan",
+      "file_name": "loulan"
+    },
+    {
+      "display_name": "Maomao",
+      "file_name": "maomao"
+    },
+    {
+      "display_name": "Shishui",
+      "file_name": "shisui"
+    },
+    {
+      "display_name": "Suirei",
+      "file_name": "suirei"
+    },
+    {
+      "display_name": "Xiaolan",
+      "file_name": "xiaolan"
+    },
+  ],
+}

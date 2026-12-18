@@ -1,0 +1,33 @@
+    {
+  "pack_display_name": "Scooby Doo",
+  "uncategorized": [
+    {
+      "display_name": "Daphne Blake",
+      "file_name": "daphne_blake"
+    },
+    {
+      "display_name": "Fred Jones",
+      "file_name": "fred_jones"
+    },
+    {
+      "display_name": "Mystery Machine",
+      "file_name": "mystery_machine"
+    },
+    {
+      "display_name": "Scooby-Doo",
+      "file_name": "scooby_doo"
+    },
+    {
+      "display_name": "Scrappy-Doo",
+      "file_name": "scrappy_doo"
+    },
+    {
+      "display_name": "Shaggy Rogers",
+      "file_name": "shaggy_rogers"
+    },
+    {
+      "display_name": "Velma Dinkley",
+      "file_name": "velma_dinkley"
+    },
+  ],
+}

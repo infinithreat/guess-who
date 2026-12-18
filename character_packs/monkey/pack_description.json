@@ -1,0 +1,70 @@
+    {
+  "pack_display_name": "Monkey",
+  "uncategorized": [
+    {
+      "display_name": "Baboon",
+      "file_name": "baboon"
+    },
+    {
+      "display_name": "Capchin",
+      "file_name": "capchin"
+    },
+    {
+      "display_name": "Colobus Monkey",
+      "file_name": "colobus_monkey"
+    },
+    {
+      "display_name": "Gorilla",
+      "file_name": "gorilla"
+    },
+    {
+      "display_name": "Howler Monkey",
+      "file_name": "howler_monkey"
+    },
+    {
+      "display_name": "Marmoset",
+      "file_name": "marmoset"
+    },
+    {
+      "display_name": "Night Monkey",
+      "file_name": "night_monkey"
+    },
+    {
+      "display_name": "Orangutan",
+      "file_name": "orangutan"
+    },
+    {
+      "display_name": "Proboscis Monkey",
+      "file_name": "proboscis_monkey"
+    },
+    {
+      "display_name": "Saki",
+      "file_name": "saki"
+    },
+    {
+      "display_name": "Snub Nose Monkey",
+      "file_name": "snub_nose_monkey"
+    },
+    {
+      "display_name": "Spider Monkey",
+      "file_name": "spider_monkey"
+    },
+    {
+      "display_name": "Talapoin",
+      "file_name": "talapoin"
+    },
+    {
+      "display_name": "Tamarin",
+      "file_name": "tamarin"
+    },
+    {
+      "display_name": "Titi Monkey",
+      "file_name": "titi_monkey"
+    },
+    {
+      "display_name": "Uakari",
+      "file_name": "uakari"
+    }
+  ]
+}
+

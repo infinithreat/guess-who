@@ -1,0 +1,456 @@
+{
+  "pack_display_name": "Advance Wars",
+  "subpacks": [
+  {
+    "name": "Advance Wars",
+    "characters": [
+        {
+          "display_name": "Andy",
+          "file_name": "andy"
+        },
+        {
+          "display_name": "Max",
+          "file_name": "max"
+        },
+        {
+          "display_name": "Sami",
+          "file_name": "sami"
+        },
+        {
+          "display_name": "Nell",
+          "file_name": "nell"
+        },
+        {
+          "display_name": "Olaf",
+          "file_name": "olaf"
+        },
+        {
+          "display_name": "Grit",
+          "file_name": "grit"
+        },
+        {
+          "display_name": "Eagle",
+          "file_name": "eagle"
+        },
+        {
+          "display_name": "Drake",
+          "file_name": "drake"
+        },
+        {
+          "display_name": "Kanbei",
+          "file_name": "kanbei"
+        },
+        {
+          "display_name": "Sonja",
+          "file_name": "sonja"
+        },
+        {
+          "display_name": "Sturm",
+          "file_name": "sturm"
+        },
+	      {
+	        "display_name": "Clone Andy",
+	        "file_name": "clone_andy"
+	      }
+      ]
+    },
+    {
+    "name": "Advance Wars 2: Black Hole Rising",
+    "characters": [
+        {
+          "display_name": "Andy",
+          "file_name": "andy"
+        },
+        {
+          "display_name": "Max",
+          "file_name": "max"
+        },
+        {
+          "display_name": "Nell",
+          "file_name": "nell"
+        },
+        {
+          "display_name": "Hachi",
+          "file_name": "hachi"
+        },
+        {
+          "display_name": "Olaf",
+          "file_name": "olaf"
+        },
+        {
+          "display_name": "Grit",
+          "file_name": "grit"
+        },
+        {
+          "display_name": "Colin",
+          "file_name": "colin"
+        },
+        {
+          "display_name": "Eagle",
+          "file_name": "eagle"
+        },
+        {
+          "display_name": "Drake",
+          "file_name": "drake"
+        },
+        {
+          "display_name": "Jess",
+          "file_name": "jess"
+        },
+        {
+          "display_name": "Kanbei",
+          "file_name": "Kanbei"
+        },
+        {
+          "display_name": "Sonja",
+          "file_name": "sonja"
+        },
+        {
+          "display_name": "Sensei",
+          "file_name": "sensei"
+        },
+        {
+          "display_name": "Sturm",
+          "file_name": "sturm"
+        },
+        {
+          "display_name": "Hawke",
+          "file_name": "hawke"
+        },
+        {
+          "display_name": "Adder",
+          "file_name": "adder"
+        },
+        {
+          "display_name": "Lash",
+          "file_name": "lash"
+        },
+        {
+          "display_name": "Flak",
+          "file_name": "flak"
+        }
+      ]
+    },
+    {
+    "name": "Advance Wars: Dual strike",
+    "characters": [
+        {
+          "display_name": "Andy",
+          "file_name": "andy"
+        },
+        {
+          "display_name": "Max",
+          "file_name": "max"
+        },
+        {
+          "display_name": "Nell",
+          "file_name": "nell"
+        },
+        {
+          "display_name": "Hachi",
+          "file_name": "hachi"
+        },
+        {
+          "display_name": "Jake",
+          "file_name": "jake"
+        },
+        {
+          "display_name": "Rachel",
+          "file_name": "rachel"
+        },
+        {
+          "display_name": "Olaf",
+          "file_name": "olaf"
+        },
+        {
+          "display_name": "Grit",
+          "file_name": "grit"
+        },
+        {
+          "display_name": "Colin",
+          "file_name": "colin"
+        },
+        {
+          "display_name": "Sasha",
+          "file_name": "sasha"
+        },
+        {
+          "display_name": "Eagle",
+          "file_name": "eagle"
+        },
+        {
+          "display_name": "Drake",
+          "file_name": "drake"
+        },
+        {
+          "display_name": "Jess",
+          "file_name": "jess"
+        },
+        {
+          "display_name": "Kanbei",
+          "file_name": "kanbei"
+        },
+        {
+          "display_name": "Sonja",
+          "file_name": "sonja"
+        },
+        {
+          "display_name": "Sensei",
+          "file_name": "sensei"
+        },
+        {
+          "display_name": "Grimm",
+          "file_name": "grimm"
+        },
+        {
+          "display_name": "Hawke",
+          "file_name": "hawke"
+        },
+        {
+          "display_name": "Adder",
+          "file_name": "adder"
+        },
+        {
+          "display_name": "Lash",
+          "file_name": "lash"
+        },
+        {
+          "display_name": "Flak",
+          "file_name": "flak"
+        },
+        {
+          "display_name": "Jugger",
+          "file_name": "jugger"
+        },
+        {
+          "display_name": "Koal",
+          "file_name": "koal"
+        },
+        {
+          "display_name": "Kindle",
+          "file_name": "kindle"
+        },
+        {
+          "display_name": "Von Bolt",
+          "file_name": "von_bolt"
+        },
+	{
+	  "display_name": "Clone Andy",
+	  "file_name": "clone_andy"
+	}
+      ]
+    },
+    {
+    "name": "Advance Wars : Days of Ruin",
+    "characters": [
+        {
+          "display_name": "Captain Brenner",
+          "file_name": "captain_brenner"
+        },
+        {
+          "display_name": "Lieutenant Lin",
+          "file_name": "lieutenant_lin"
+        },
+        {
+          "display_name": "Will",
+          "file_name": "will"
+        },
+        {
+          "display_name": "Isabella",
+          "file_name": "isabella"
+        },
+        {
+          "display_name": "Caulder",
+          "file_name": "caulder"
+        },
+        {
+          "display_name": "Penny",
+          "file_name": "penny"
+        },
+        {
+          "display_name": "Tabitha",
+          "file_name": "tabitha"
+        },
+        {
+          "display_name": "The Beast",
+          "file_name": "the_beast"
+        },
+        {
+          "display_name": "Admiral Greyfield",
+          "file_name": "admiral_greyfield"
+        },
+        {
+          "display_name": "Waylon",
+          "file_name": "waylon"
+        },
+        {
+          "display_name": "Davis",
+          "file_name": "davis"
+        },
+        {
+          "display_name": "General Forsythe",
+          "file_name": "general_forsythe"
+        },
+        {
+          "display_name": "Gage",
+          "file_name": "gage"
+        },
+        {
+          "display_name": "Tasha",
+          "file_name": "tasha"
+        }
+      ]
+    }
+  ],
+  "multi_subpack_characters": [
+    {
+      "name": "Andy",
+      "subpacks" : [
+        "Advanced Wars",
+        "Advanced Wars 2: Black Hole Rising",
+        "Advanced Wars: Dual Strike "
+      ]
+    },{
+      "name": "Max",
+      "subpacks" : [
+        "Advanced Wars",
+        "Advanced Wars 2: Black Hole Rising",
+        "Advanced Wars: Dual Strike "
+      ]
+    },
+    {
+      "name": "Sami",
+      "subpacks" : [
+        "Advanced Wars",
+        "Advanced Wars 2: Black Hole Rising",
+        "Advanced Wars: Dual Strike "
+      ]
+    },
+    {
+      "name": "Nell",
+      "subpacks" : [
+        "Advanced Wars",
+        "Advanced Wars 2: Black Hole Rising",
+        "Advanced Wars: Dual Strike "
+      ]
+    },
+    {
+      "name": "Hachi",
+      "subpacks" : [
+        "Advanced Wars 2: Black Hole Rising",
+        "Advanced Wars: Dual Strike "
+      ]
+    },
+    {
+      "name": "Olaf",
+      "subpacks" : [
+        "Advanced Wars",
+        "Advanced Wars 2: Black Hole Rising",
+        "Advanced Wars: Dual Strike "
+      ]
+    },
+    {
+      "name": "Grit",
+      "subpacks" : [
+        "Advanced Wars",
+        "Advanced Wars 2: Black Hole Rising",
+        "Advanced Wars: Dual Strike "
+      ]
+    },
+    {
+      "name": "Colin",
+      "subpacks" : [
+        "Advanced Wars 2: Black Hole Rising",
+        "Advanced Wars: Dual Strike "
+      ]
+    },
+    {
+      "name": "Eagle",
+      "subpacks" : [
+        "Advanced Wars",
+        "Advanced Wars 2: Black Hole Rising",
+        "Advanced Wars: Dual Strike "
+      ]
+    },
+    {
+      "name": "Drake",
+      "subpacks" : [
+        "Advanced Wars",
+        "Advanced Wars 2: Black Hole Rising",
+        "Advanced Wars: Dual Strike "
+      ]
+    },
+    {
+      "name": "Jess",
+      "subpacks" : [
+        "Advanced Wars 2: Black Hole Rising",
+        "Advanced Wars: Dual Strike "
+      ]
+    },
+    {
+      "name": "Kanbei",
+      "subpacks" : [
+        "Advanced Wars",
+        "Advanced Wars 2: Black Hole Rising",
+        "Advanced Wars: Dual Strike "
+      ]
+    },
+    {
+      "name": "Sonja",
+      "subpacks" : [
+        "Advanced Wars",
+        "Advanced Wars 2: Black Hole Rising",
+        "Advanced Wars: Dual Strike "
+      ]
+    },
+    {
+      "name": "Sensei",
+      "subpacks" : [
+        "Advanced Wars 2: Black Hole Rising",
+        "Advanced Wars: Dual Strike "
+      ]
+    },
+    {
+      "name": "Sturm",
+      "subpacks" : [
+        "Advanced Wars",
+        "Advanced Wars 2: Black Hole Rising"
+      ]
+    },
+    {
+      "name": "Hawke",
+      "subpacks" : [
+        "Advanced Wars 2: Black Hole Rising",
+        "Advanced Wars: Dual Strike "
+      ]
+    },
+    {
+      "name": "Adder",
+      "subpacks" : [
+        "Advanced Wars 2: Black Hole Rising",
+        "Advanced Wars: Dual Strike "
+      ]
+    },
+    {
+      "name": "Lash",
+      "subpacks" : [
+        "Advanced Wars 2: Black Hole Rising",
+        "Advanced Wars: Dual Strike "
+      ]
+    },
+    {
+      "name": "Flak",
+      "subpacks" : [
+        "Advanced Wars 2: Black Hole Rising",
+        "Advanced Wars: Dual Strike "
+      ]
+    },
+    {
+      "name": "Clone Andy",
+      "subpacks" : [
+        "Advanced Wars",
+        "Advanced Wars: Dual Strike "
+      ]
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "pack_display_name": "Sonic The Hedgehog",
+  "subpacks": [
+  {
+    "name": "Modern Sonic",
+    "characters": [
+    {
+      "display_name": "Amy Rose",
+      "file_name": "modern_amy"
+    },
+    {
+      "display_name": "Big the Cat",
+      "file_name": "modern_big"
+    },
+    {
+      "display_name": "Blaze the Cat",
+      "file_name": "modern_blaze"
+    },
+    {
+      "display_name": "Chao",
+      "file_name": "modern_chao"
+    },
+    {
+      "display_name": "Charmy Bee",
+      "file_name": "modern_charmy"
+    },
+    {
+      "display_name": "Cream the Rabbit",
+      "file_name": "modern_cream"
+    },
+    {
+      "display_name": "Dr. Eggman",
+      "file_name": "modern_eggman"
+    },
+    {
+      "display_name": "Espio the Chameleon",
+      "file_name": "modern_espio"
+    },
+    {
+      "display_name": "Knuckles the Echidna",
+      "file_name": "modern_knuckles"
+    },
+    {
+      "display_name": "Metal Sonic",
+      "file_name": "modern_metal"
+    },
+    {
+      "display_name": "E-123 Omega",
+      "file_name": "modern_omega"
+    },
+    {
+      "display_name": "Rouge the Bat",
+      "file_name": "modern_rouge"
+    },
+    {
+      "display_name": "Shadow the Hedgehog",
+      "file_name": "modern_shadow"
+    },
+    {
+      "display_name": "Silver the Hedgehog",
+      "file_name": "modern_silver"
+    },
+    {
+      "display_name": "Sonic the Hedgehog",
+      "file_name": "modern_sonic"
+    },
+    {
+      "display_name": "Miles 'Tails' Prower",
+      "file_name": "modern_tails"
+    },
+    {
+      "display_name": "Vector the Crocodile",
+      "file_name": "modern_vector"
+    }
+      ]
+    },
+    {
+    "name": "Classic Sonic",
+    "characters": [
+    {
+      "display_name": "Amy Rose",
+      "file_name": "classic_amy"
+    },
+    {
+      "display_name": "Charmy Bee",
+      "file_name": "classic_charmy"
+    },
+    {
+      "display_name": "Dr. Eggman",
+      "file_name": "classic_eggman"
+    },
+    {
+      "display_name": "Espio the Chameleon",
+      "file_name": "classic_espio"
+    },
+    {
+      "display_name": "Knuckles the Echidna",
+      "file_name": "classic_knuckles"
+    },
+    {
+      "display_name": "Metal Sonic",
+      "file_name": "classic_metal"
+    },
+    {
+      "display_name": "Sonic the Hedgehog",
+      "file_name": "classic_sonic"
+    },
+    {
+      "display_name": "Miles 'Tails' Prower",
+      "file_name": "classic_tails"
+    },
+    {
+      "display_name": "Vector the Crocodile",
+      "file_name": "classic_vector"
+    }
+      ]
+    }
+  ],
+  "multi_subpack_characters": [
+  {
+    "name": "Amy Rose",
+    "subpacks" : [
+      "Modern Sonic",
+      "Classic Sonic"
+      ]
+  },
+  {
+    "name": "Charmy Bee",
+    "subpacks" : [
+      "Modern Sonic",
+      "Classic Sonic"
+      ]
+  },
+  {
+    "name": "Dr. Eggman",
+    "subpacks" : [
+      "Modern Sonic",
+      "Classic Sonic"
+      ]
+  },
+  {
+    "name": "Espio the Chameleon",
+    "subpacks" : [
+      "Modern Sonic",
+      "Classic Sonic"
+      ]
+  },
+  {
+    "name": "Knuckles the Echidna",
+    "subpacks" : [
+      "Modern Sonic",
+      "Classic Sonic"
+      ]
+  },
+  {
+    "name": "Metal Sonic",
+    "subpacks" : [
+      "Modern Sonic",
+      "Classic Sonic"
+      ]
+  },
+  {
+    "name": "Sonic the Hedgehog",
+    "subpacks" : [
+      "Modern Sonic",
+      "Classic Sonic"
+      ]
+  },
+  {
+    "name": "Miles 'Tails' Prower",
+    "subpacks" : [
+      "Modern Sonic",
+      "Classic Sonic"
+      ]
+  },
+  {
+    "name": "Vector the Crocodile",
+    "subpacks" : [
+      "Modern Sonic",
+      "Classic Sonic"
+      ]
+  }
+  ]
+}

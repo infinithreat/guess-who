@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://di5c81yceggp5"]
+
+[ext_resource type="Texture2D" uid="uid://ddpyn20bgs2el" path="res://HelloChat.jpg" id="1_8vqtw"]
+[ext_resource type="Script" uid="uid://btvrhwhqcudtr" path="res://Cell.gd" id="1_ef6mr"]
+[ext_resource type="Texture2D" uid="uid://b5g3koyxj32it" path="res://X.png" id="3_hqjpw"]
+[ext_resource type="Script" uid="uid://cp6pb5722yooa" path="res://marker.gd" id="3_p3prn"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_l15nq"]
+font_size = 45
+outline_size = 10
+outline_color = Color(0, 0, 0, 1)
+
+[node name="Cell" type="Control" unique_id=730631771]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_ef6mr")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1585407296]
+layout_mode = 0
+offset_right = 400.0
+offset_bottom = 400.0
+color = Color(0.136, 0.17226666, 0.2, 1)
+
+[node name="CharacterSprite" type="TextureRect" parent="." unique_id=194876102]
+layout_mode = 0
+offset_right = 400.0
+offset_bottom = 400.0
+texture = ExtResource("1_8vqtw")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="." unique_id=724877570]
+layout_mode = 0
+offset_top = 200.0
+offset_right = 400.0
+offset_bottom = 400.0
+text = "hello chat"
+label_settings = SubResource("LabelSettings_l15nq")
+horizontal_alignment = 1
+vertical_alignment = 2
+autowrap_mode = 2
+
+[node name="Marker" type="TextureRect" parent="." unique_id=57458200]
+layout_mode = 0
+offset_right = 400.0
+offset_bottom = 400.0
+texture = ExtResource("3_hqjpw")
+expand_mode = 1
+script = ExtResource("3_p3prn")

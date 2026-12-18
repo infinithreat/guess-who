@@ -1,0 +1,29 @@
+{
+  "pack_display_name": "Madoka Magica",
+  "uncategorized": [
+    {
+      "display_name": "Homura Akemi",
+      "file_name": "homura_akemi"
+    },
+    {
+      "display_name": "Kyoko Sakura",
+      "file_name": "kyoko_sakura"
+    },
+    {
+      "display_name": "Kyubey",
+      "file_name": "kyubey"
+    },
+    {
+      "display_name": "Madoka Kaname",
+      "file_name": "madoka_kaname"
+    },
+    {
+      "display_name": "Mami Tomoe",
+      "file_name": "mami_tomoe"
+    },
+    {
+      "display_name": "Sayaka Miki",
+      "file_name": "sayaka_miki"
+    },
+  ],
+}

@@ -1,0 +1,53 @@
+{
+  "pack_display_name": "Looney Tunes",
+  "uncategorized": [
+    {
+      "display_name": "Bugs Bunny",
+      "file_name": "bugs_bunny"
+    },
+    {
+      "display_name": "Daffy Duck",
+      "file_name": "daffy_duck"
+    },
+    {
+      "display_name": "Elmer Fudd",
+      "file_name": "elmer_fudd"
+    },
+    {
+      "display_name": "Marvin the Martian",
+      "file_name": "marvin_the_martian"
+    },
+    {
+      "display_name": "Porky Pig",
+      "file_name": "porky_pig"
+    },
+    {
+      "display_name": "Road Runner",
+      "file_name": "road_runner"
+    },
+    {
+      "display_name": "Speedy Gonzales",
+      "file_name": "speedy_gonzales"
+    },
+    {
+      "display_name": "Sylvester",
+      "file_name": "sylvester"
+    },
+    {
+      "display_name": "Tazmanian Devil",
+      "file_name": "tazmanian_devil"
+    },
+    {
+      "display_name": "Tweety",
+      "file_name": "tweety"
+    },
+    {
+      "display_name": "Wile E. Coyote",
+      "file_name": "wile_e_coyote"
+    },
+    {
+      "display_name": "Yosemite Sam",
+      "file_name": "yosemite_sam"
+    },
+  ],
+}

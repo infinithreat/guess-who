@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://cwnob86g2ymy2"]
+
+[ext_resource type="Script" uid="uid://dqhi573ufowbi" path="res://board.gd" id="1_psm7c"]
+[ext_resource type="Script" uid="uid://bxar4icdu23r1" path="res://board_camera.gd" id="2_8l818"]
+[ext_resource type="Script" uid="uid://b20qdlw53nvo2" path="res://go_to_pack_select_button.gd" id="3_8l818"]
+
+[node name="Board" type="Node2D" unique_id=253553786]
+script = ExtResource("1_psm7c")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1055287670]
+script = ExtResource("2_8l818")
+
+[node name="GoToSelect" type="Button" parent="." unique_id=1067946229]
+offset_left = -25.0
+offset_top = -79.0
+offset_right = 475.0
+offset_bottom = 41.0
+theme_override_constants/h_separation = 4
+theme_override_font_sizes/font_size = 50
+text = "Go to Pack Select"
+script = ExtResource("3_8l818")

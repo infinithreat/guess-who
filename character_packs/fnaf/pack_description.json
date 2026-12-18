@@ -1,0 +1,230 @@
+{
+  "pack_display_name": "Five Night's at Freddy's",
+  "subpacks": [
+  {
+    "name": "FNaF 1",
+    "characters": [
+    {        
+      "display_name": "Freddy Fazbear",
+      "file_name": "freddy"
+    },
+    {
+      "display_name": "Bonnie",
+      "file_name": "bonnie"
+    },
+        {
+      "display_name": "Chica",
+      "file_name": "chica"
+    },
+    {
+      "display_name": "Foxy",
+      "file_name": "foxy"
+    },
+    {
+      "display_name": "Golden Freddy",
+      "file_name": "golden_freddy_fnaf1"
+    }
+      ]
+    },
+    {
+    "name": "FNaF 2",
+    "characters": [
+    {
+      "display_name": "Toy Freddy",
+      "file_name": "toy_freddy"
+    },
+    {
+      "display_name": "Toy Bonnie",
+      "file_name": "toy_bonnie"
+    },
+    {
+      "display_name": "Toy Chica",
+      "file_name": "toy_chica"
+    },
+    {
+      "display_name": "Mangle",
+      "file_name": "mangle"
+    },
+    {
+      "display_name": "Balloon Boy",
+      "file_name": "balloon_boy"
+    },
+        {
+      "display_name": "Withered Freddy",
+      "file_name": "with_freddy"
+    },
+    {
+      "display_name": "Withered Bonnie",
+      "file_name": "with_bonnie"
+    },
+    {
+      "display_name": "Withered Chica",
+      "file_name": "with_chica"
+    },
+    {
+      "display_name": "Withered Foxy",
+      "file_name": "with_foxy"
+    },
+    {
+      "display_name": "Marionette",
+      "file_name": "marionette"
+    },
+    {
+      "display_name": "Golden Freddy",
+      "file_name": "golden_freddy_fnaf2"
+    },
+    {
+      "display_name": "Purple Guy",
+      "file_name": "purple_guy_fnaf2"
+    }
+      ]
+    },
+    {
+    "name": "FNaF 3",
+    "characters": [
+    {
+      "display_name": "Springtrap",
+      "file_name": "springtrap"
+    },
+    {
+      "display_name": "Purple Guy",
+      "file_name": "purple_guy_fnaf3"
+    }
+      ]
+    },
+    {
+    "name": "FNaF 4",
+    "characters": [
+    {
+      "display_name": "Nightmare Freddy",
+      "file_name": "night_freddy"
+    },
+    {
+      "display_name": "Nightmare Bonnie",
+      "file_name": "night_bonnie"
+    },
+    {
+      "display_name": "Nightmare Chica",
+      "file_name": "night_chica"
+    },
+    {
+      "display_name": "Nightmare Foxy",
+      "file_name": "night_foxy"
+    },
+    {
+      "display_name": "Nightmare Fredbear",
+      "file_name": "night_fredbear"
+    },
+    {
+      "display_name": "Crying Child",
+      "file_name": "crying_child"
+    },
+    {
+      "display_name": "Purple Guy",
+      "file_name": "purple_guy_fnaf4"
+    }
+      ]
+    },
+    {
+    "name": "FNaF: Sister Location",
+    "characters": [
+    {
+      "display_name": "Circus Baby",
+      "file_name": "baby"
+    },
+    {
+      "display_name": "Ballora",
+      "file_name": "ballora"
+    },
+    {
+      "display_name": "Funtime Freddy",
+      "file_name": "fun_freddy"
+    },
+    {
+      "display_name": "Funtime Foxy",
+      "file_name": "fun_foxy"
+    },
+    {
+      "display_name": "Ennard",
+      "file_name": "ennard"
+    }
+      ]
+    },
+    {
+    "name": "Freddy Fazbear's Pizzeria Simulator",
+    "characters": [
+    {
+      "display_name": "Molten Freddy",
+      "file_name": "molten_freddy"
+    },
+    {
+      "display_name": "Scraptrap",
+      "file_name": "scraptrap"
+    },
+    {
+      "display_name": "Scrap Baby",
+      "file_name": "scrap_baby"
+    },
+    {
+      "display_name": "Lefty",
+      "file_name": "lefty"
+    },
+    {
+      "display_name": "Mr. Hippo",
+      "file_name": "hippo"
+    }
+      ]
+    },
+    {
+    "name": "FNaF: Help Wanted",
+    "characters": [
+    {
+      "display_name": "Glitchtrap",
+      "file_name": "glitchtrap"
+    }
+      ]
+    },
+    {
+    "name": "FNaF: Security Breach",
+    "characters": [
+    {
+      "display_name": "Glamrock Freddy",
+      "file_name": "glam_freddy"
+    },
+    {
+      "display_name": "Glamrock Chica",
+      "file_name": "glam_chica"
+    },
+    {
+      "display_name": "Roxanne Wolf",
+      "file_name": "roxy"
+    },
+    {
+      "display_name": "Monty",
+      "file_name": "monty"
+    },
+    {
+      "display_name": "Vanny",
+      "file_name": "vanny"
+    }
+      ]
+    }
+  ],
+  "multi_subpack_characters": [
+  {
+    "name": "Purple Guy",
+    "subpacks" : [
+      "FNaF 2",
+      "FNaF 3",
+      "FNaF 4"
+      ]
+   },
+   {
+    "name": "Golden Freddy",
+    "subpacks" : [
+      "FNaF 1",
+      "FNaF 2"
+      ]
+   }
+  ]
+}

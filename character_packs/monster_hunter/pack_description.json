@@ -1,0 +1,1550 @@
+{
+  "pack_display_name": "Monster Hunter",
+  "uncategorized_characters": [
+    {
+      "display_name": "Rathalos",
+      "file_name": "rathalos"
+    },
+    {
+      "display_name": "Rathian",
+      "file_name": "rathian"
+    },
+    {
+      "display_name": "Diablos",
+      "file_name": "diablos"
+    },
+    {
+      "display_name": "Plesioth",
+      "file_name": "plesioth"
+    },
+    {
+      "display_name": "Bullfango",
+      "file_name": "bullfango"
+    },
+    {
+      "display_name": "Felyne",
+      "file_name": "felyne"
+    },
+    {
+      "display_name": "Poogie",
+      "file_name": "poogie"
+    }
+  ],
+  "subpacks": [
+  {
+    "name": "First Generation",
+    "characters": [
+        {
+          "display_name": "Basarios",
+          "file_name": "basarios"
+        },
+        {
+          "display_name": "Cephadrome",
+          "file_name": "cephadrome"
+        },
+        {
+          "display_name": "Fatalis",
+          "file_name": "fatalis"
+        },
+        {
+          "display_name": "Black Gravios",
+          "file_name": "black_gravios"
+        },
+        {
+          "display_name": "Crimson Fatalis",
+          "file_name": "crimson_fatalis"
+        },
+        {
+          "display_name": "Gendrome",
+          "file_name": "gendrome"
+        },
+        {
+          "display_name": "Gravios",
+          "file_name": "gravios"
+        },
+        {
+          "display_name": "Gypceros",
+          "file_name": "gypceros"
+        },
+        {
+          "display_name": "Iodrome",
+          "file_name": "iodrome"
+        },
+        {
+          "display_name": "Khezu",
+          "file_name": "khezu"
+        },
+        {
+          "display_name": "Kirin",
+          "file_name": "kirin"
+        },
+        {
+          "display_name": "Lao-Shan Lung",
+          "file_name": "lao_shan_lung"
+        },
+        {
+          "display_name": "Monoblos",
+          "file_name": "monoblos"
+        },
+        {
+          "display_name": "Velocidrome",
+          "file_name": "velocidrome"
+        },
+        {
+          "display_name": "Yian Kut-Ku",
+          "file_name": "yian_kut_ku"
+        },
+        {
+          "display_name": "Becky",
+          "file_name": "becky"
+        },
+        {
+          "display_name": "Kokoto Chief",
+          "file_name": "kokoto_chief"
+        },
+        {
+          "display_name": "Doris",
+          "file_name": "doris"
+        },
+        {
+          "display_name": "Treshi",
+          "file_name": "treshi"
+        }
+      ]
+    },
+  {
+    "name": "Second Generation",
+    "characters": [
+        {
+          "display_name": "Basarios",
+          "file_name": "basarios"
+        },
+        {
+          "display_name": "Cephadrome",
+          "file_name": "cephadrome"
+        },
+        {
+          "display_name": "Fatalis",
+          "file_name": "fatalis"
+        },
+        {
+          "display_name": "Black Gravios",
+          "file_name": "black_gravios"
+        },
+        {
+          "display_name": "Crimson Fatalis",
+          "file_name": "crimson_fatalis"
+        },
+        {
+          "display_name": "Gendrome",
+          "file_name": "gendrome"
+        },
+        {
+          "display_name": "Gravios",
+          "file_name": "gravios"
+        },
+        {
+          "display_name": "Gypceros",
+          "file_name": "gypceros"
+        },
+        {
+          "display_name": "Iodrome",
+          "file_name": "iodrome"
+        },
+        {
+          "display_name": "Khezu",
+          "file_name": "khezu"
+        },
+        {
+          "display_name": "Kirin",
+          "file_name": "kirin"
+        },
+        {
+          "display_name": "Lao-Shan Lung",
+          "file_name": "lao_shan_lung"
+        },
+        {
+          "display_name": "Monoblos",
+          "file_name": "monoblos"
+        },
+        {
+          "display_name": "Velocidrome",
+          "file_name": "velocidrome"
+        },
+        {
+          "display_name": "Yian Kut-Ku",
+          "file_name": "yian_kut_ku"
+        },
+        {
+          "display_name": "Akantor",
+          "file_name": "akantor"
+        },
+        {
+          "display_name": "Blangonga",
+          "file_name": "blangonga"
+        },
+        {
+          "display_name": "Chameleos",
+          "file_name": "chameleos"
+        },
+        {
+          "display_name": "Congalala",
+          "file_name": "congalala"
+        },
+        {
+          "display_name": "Daimyo Hermitaur",
+          "file_name": "daimyo_hermitaur"
+        },
+        {
+          "display_name": "Giadrome",
+          "file_name": "giadrome"
+        },
+        {
+          "display_name": "Hypnocatrice",
+          "file_name": "hypnocatrice"
+        },
+        {
+          "display_name": "King Shakalaka",
+          "file_name": "king_shakalaka"
+        },
+        {
+          "display_name": "Lunastra",
+          "file_name": "lunastra"
+        },
+        {
+          "display_name": "Shen Gaoren",
+          "file_name": "Shen_gaoren"
+        },
+        {
+          "display_name": "Vespoid Queen",
+          "file_name": "vespoid_queen"
+        },
+        {
+          "display_name": "Yama Tsukami",
+          "file_name": "yama_tsukami"
+        },
+        {
+          "display_name": "Lavasioth",
+          "file_name": "lavasioth"
+        },
+        {
+          "display_name": "Rajang",
+          "file_name": "rajang"
+        },
+        {
+          "display_name": "Kushala Daora",
+          "file_name": "kushala_daora"
+        },
+        {
+          "display_name": "Shogun Ceanataur",
+          "file_name": "shogun_ceanataur"
+        },
+        {
+          "display_name": "Teostra",
+          "file_name": "teostra"
+        },
+        {
+          "display_name": "Nargacuga",
+          "file_name": "nargacuga"
+        },
+        {
+          "display_name": "Tigrex",
+          "file_name": "tigrex"
+        },
+        {
+          "display_name": "Ukanlos",
+          "file_name": "ukanlos"
+        },
+        {
+          "display_name": "Kokoto Chief",
+          "file_name": "kokoto_chief"
+        },
+        {
+          "display_name": "Patty",
+          "file_name": "patty"
+        },
+        {
+          "display_name": "Peddling Granny",
+          "file_name": "peddling_granny"
+        },
+        {
+          "display_name": "Songstress",
+          "file_name": "songstress"
+        },
+        {
+          "display_name": "Armory Granny",
+          "file_name": "armory_granny"
+        },
+        {
+          "display_name": "Master Shipwright",
+          "file_name": "master_shipwright"
+        },
+        {
+          "display_name": "Trenya",
+          "file_name": "trenya"
+        },
+        {
+          "display_name": "Treshi",
+          "file_name": "treshi"
+        },
+        {
+          "display_name": "Felcote",
+          "file_name": "felcote"
+        },
+        {
+          "display_name": "Shirley",
+          "file_name": "shirley"
+        },
+        {
+          "display_name": "Pokke Chief",
+          "file_name": "pokke_chief"
+        },
+        {
+          "display_name": "Pokke Manager",
+          "file_name": "pokke_manager"
+        }
+      ]
+    },
+  {
+    "name": "Third Generation",
+    "characters": [
+        {
+          "display_name": "Nargacuga",
+          "file_name": "nargacuga"
+        },
+        {
+          "display_name": "Tigrex",
+          "file_name": "tigrex"
+        },
+        {
+          "display_name": "Ukanlos",
+          "file_name": "ukanlos"
+        },
+        {
+          "display_name": "Ceadeus",
+          "file_name": "ceadeus"
+        },
+        {
+          "display_name": "Dire Miralis",
+          "file_name": "dire_miralis"
+        },
+        {
+          "display_name": "Gigginox",
+          "file_name": "gigginox"
+        },
+        {
+          "display_name": "Gobul",
+          "file_name": "gobul"
+        },
+        {
+          "display_name": "Great Baggi",
+          "file_name": "great_baggi"
+        },
+        {
+          "display_name": "Great Wroggi",
+          "file_name": "great_wroggi"
+        },
+        {
+          "display_name": "Jhen Mohran",
+          "file_name": "jhen_mohran"
+        },
+        {
+          "display_name": "Qurupeco",
+          "file_name": "qurupeco"
+        },
+        {
+          "display_name": "Agnaktor",
+          "file_name": "agnaktor"
+        },
+        {
+          "display_name": "Alatreon",
+          "file_name": "alatreon"
+        },
+        {
+          "display_name": "Amatsumagatsuchi",
+          "file_name": "amatsumagatsuchi"
+        },
+        {
+          "display_name": "Arzuros",
+          "file_name": "arzuros"
+        },
+        {
+          "display_name": "Barioth",
+          "file_name": "barioth"
+        },
+        {
+          "display_name": "Barroth",
+          "file_name": "barroth"
+        },
+        {
+          "display_name": "Brachydios",
+          "file_name": "brachydios"
+        },
+        {
+          "display_name": "Deviljho",
+          "file_name": "deviljho"
+        },
+        {
+          "display_name": "Savage Deviljho",
+          "file_name": "savage_deviljho"
+        },
+        {
+          "display_name": "Duramboros",
+          "file_name": "duramboros"
+        },
+        {
+          "display_name": "Great Jaggi",
+          "file_name": "great_jaggi"
+        },
+        {
+          "display_name": "Lagiacrus",
+          "file_name": "lagiacrus"
+        },
+        {
+          "display_name": "Lagombi",
+          "file_name": "lagombi"
+        },
+        {
+          "display_name": "Nibelsnarf",
+          "file_name": "nibelsnarf"
+        },
+        {
+          "display_name": "Royal Ludroth",
+          "file_name": "royal_ludroth"
+        },
+        {
+          "display_name": "Uragaan",
+          "file_name": "uragaan"
+        },
+        {
+          "display_name": "Volvidon",
+          "file_name": "volvidon"
+        },
+        {
+          "display_name": "Zinogre",
+          "file_name": "zinogre"
+        },
+        {
+          "display_name": "Stygian Zinogre",
+          "file_name": "stygian_zinogre"
+        },
+        {
+          "display_name": "Erina",
+          "file_name": "erina"
+        },
+        {
+          "display_name": "Laura",
+          "file_name": "laura"
+        },
+        {
+          "display_name": "Peddling Granny",
+          "file_name": "peddling_granny"
+        },
+        {
+          "display_name": "Konoha",
+          "file_name": "konoha"
+        },
+        {
+          "display_name": "The Transpurrter",
+          "file_name": "the_transpurrter"
+        },
+        {
+          "display_name": "Yukumo Chief",
+          "file_name": "yukumo_chief"
+        },
+        {
+          "display_name": "Sasayu",
+          "file_name": "sasayu"
+        },
+        {
+          "display_name": "Aisha",
+          "file_name": "aisha"
+        },
+        {
+          "display_name": "Kayamba",
+          "file_name": "kayamba"
+        },
+        {
+          "display_name": "Cha-Cha",
+          "file_name": "cha_cha"
+        },
+        {
+          "display_name": "Tanzia Port Boss",
+          "file_name": "tanzia_port_boss"
+        },
+        {
+          "display_name": "Kathy",
+          "file_name": "kathy"
+        },
+        {
+          "display_name": "Neko (Means Cat)",
+          "file_name": "neko_means_cat"
+        },
+        {
+          "display_name": "Moga Chief",
+          "file_name": "moga_chief"
+        },
+        {
+          "display_name": "Argosy Captain",
+          "file_name": "argosy_captain"
+        }
+      ]
+    },
+  {
+    "name": "Fourth Generation",
+    "characters": [
+        {
+          "display_name": "Basarios",
+          "file_name": "basarios"
+        },
+        {
+          "display_name": "Cephadrome",
+          "file_name": "cephadrome"
+        },
+        {
+          "display_name": "Fatalis",
+          "file_name": "fatalis"
+        },
+        {
+          "display_name": "Black Gravios",
+          "file_name": "black_gravios"
+        },
+        {
+          "display_name": "Crimson Fatalis",
+          "file_name": "crimson_fatalis"
+        },
+        {
+          "display_name": "Gendrome",
+          "file_name": "gendrome"
+        },
+        {
+          "display_name": "Gravios",
+          "file_name": "gravios"
+        },
+        {
+          "display_name": "Gypceros",
+          "file_name": "gypceros"
+        },
+        {
+          "display_name": "Iodrome",
+          "file_name": "iodrome"
+        },
+        {
+          "display_name": "Khezu",
+          "file_name": "khezu"
+        },
+        {
+          "display_name": "Kirin",
+          "file_name": "kirin"
+        },
+        {
+          "display_name": "Lao-Shan Lung",
+          "file_name": "lao_shan_lung"
+        },
+        {
+          "display_name": "Monoblos",
+          "file_name": "monoblos"
+        },
+        {
+          "display_name": "Velocidrome",
+          "file_name": "velocidrome"
+        },
+        {
+          "display_name": "Yian Kut-Ku",
+          "file_name": "yian_kut_ku"
+        },
+        {
+          "display_name": "Akantor",
+          "file_name": "akantor"
+        },
+        {
+          "display_name": "Blangonga",
+          "file_name": "blangonga"
+        },
+        {
+          "display_name": "Chameleos",
+          "file_name": "chameleos"
+        },
+        {
+          "display_name": "Congalala",
+          "file_name": "congalala"
+        },
+        {
+          "display_name": "Daimyo Hermitaur",
+          "file_name": "daimyo_hermitaur"
+        },
+        {
+          "display_name": "Giadrome",
+          "file_name": "giadrome"
+        },
+        {
+          "display_name": "Lavasioth",
+          "file_name": "lavasioth"
+        },
+        {
+          "display_name": "Rajang",
+          "file_name": "rajang"
+        },
+        {
+          "display_name": "Kushala Daora",
+          "file_name": "kushala_daora"
+        },
+        {
+          "display_name": "Shogun Ceanataur",
+          "file_name": "shogun_ceanataur"
+        },
+        {
+          "display_name": "Teostra",
+          "file_name": "teostra"
+        },
+        {
+          "display_name": "Nargacuga",
+          "file_name": "nargacuga"
+        },
+        {
+          "display_name": "Tigrex",
+          "file_name": "tigrex"
+        },
+        {
+          "display_name": "Ukanlos",
+          "file_name": "ukanlos"
+        },
+        {
+          "display_name": "Agnaktor",
+          "file_name": "agnaktor"
+        },
+        {
+          "display_name": "Alatreon",
+          "file_name": "alatreon"
+        },
+        {
+          "display_name": "Amatsumagatsuchi",
+          "file_name": "amatsumagatsuchi"
+        },
+        {
+          "display_name": "Arzuros",
+          "file_name": "arzuros"
+        },
+        {
+          "display_name": "Barioth",
+          "file_name": "barioth"
+        },
+        {
+          "display_name": "Barroth",
+          "file_name": "barroth"
+        },
+        {
+          "display_name": "Brachydios",
+          "file_name": "brachydios"
+        },
+        {
+          "display_name": "Deviljho",
+          "file_name": "deviljho"
+        },
+        {
+          "display_name": "Savage Deviljho",
+          "file_name": "savage_deviljho"
+        },
+        {
+          "display_name": "Duramboros",
+          "file_name": "duramboros"
+        },
+        {
+          "display_name": "Great Jaggi",
+          "file_name": "great_jaggi"
+        },
+        {
+          "display_name": "Lagiacrus",
+          "file_name": "lagiacrus"
+        },
+        {
+          "display_name": "Lagombi",
+          "file_name": "lagombi"
+        },
+        {
+          "display_name": "Nibelsnarf",
+          "file_name": "nibelsnarf"
+        },
+        {
+          "display_name": "Royal Ludroth",
+          "file_name": "royal_ludroth"
+        },
+        {
+          "display_name": "Uragaan",
+          "file_name": "uragaan"
+        },
+        {
+          "display_name": "Volvidon",
+          "file_name": "volvidon"
+        },
+        {
+          "display_name": "Zinogre",
+          "file_name": "zinogre"
+        },
+        {
+          "display_name": "Stygian Zinogre",
+          "file_name": "stygian_zinogre"
+        },
+        {
+          "display_name": "Astalos",
+          "file_name": "astalos"
+        },
+        {
+          "display_name": "Boltreaver Astalos",
+          "file_name": "boltreaver_astalos"
+        },
+        {
+          "display_name": "Ahtal-Ka",
+          "file_name": "ahtal_ka"
+        },
+        {
+          "display_name": "Dah'ren Mohran",
+          "file_name": "dahren_mohran"
+        },
+        {
+          "display_name": "Dalamadur",
+          "file_name": "dalamadur"
+        },
+        {
+          "display_name": "Shah Dalamadur",
+          "file_name": "shah_dalamadur"
+        },
+        {
+          "display_name": "Gammoth",
+          "file_name": "Gammoth"
+        },
+        {
+          "display_name": "Glavenus",
+          "file_name": "glavenus"
+        },
+        {
+          "display_name": "Hellblade Glavenus",
+          "file_name": "hellblade_glavenus"
+        },
+        {
+          "display_name": "Gogmazios",
+          "file_name": "gogmazios"
+        },
+        {
+          "display_name": "Gore Magala",
+          "file_name": "gore_magala"
+        },
+        {
+          "display_name": "Chaotic Gore Magala",
+          "file_name": "chaotic_gore_magala"
+        },
+        {
+          "display_name": "Great Maccao",
+          "file_name": "great_maccao"
+        },
+        {
+          "display_name": "Kecha Wacha",
+          "file_name": "kecha_wacha"
+        },
+        {
+          "display_name": "Oroshi Kirin",
+          "file_name": "oroshi_kirin"
+        },
+        {
+          "display_name": "Malfestio",
+          "file_name": "malfestio"
+        },
+        {
+          "display_name": "Nightcloak Malfestio",
+          "file_name": "nightcloak_malfestio"
+        },
+        {
+          "display_name": "Mizutsune",
+          "file_name": "mizutsune"
+        },
+        {
+          "display_name": "Najarala",
+          "file_name": "najarala"
+        },
+        {
+          "display_name": "Tidal Najarala",
+          "file_name": "tidal_najarala"
+        },
+        {
+          "display_name": "Nakarkos",
+          "file_name": "nakarkos"
+        },
+        {
+          "display_name": "Nerscylla",
+          "file_name": "nerscylla"
+        },
+        {
+          "display_name": "Dreadking Rathalos",
+          "file_name": "dreadking_rathalos"
+        },
+        {
+          "display_name": "Dreadqueen Rathian",
+          "file_name": "dreadqueen_rathian"
+        },
+        {
+          "display_name": "Seltas",
+          "file_name": "seltas"
+        },
+        {
+          "display_name": "Seltas Queen",
+          "file_name": "seltas_queen"
+        },
+        {
+          "display_name": "Seregios",
+          "file_name": "seregios"
+        },
+        {
+          "display_name": "Shagaru Magala",
+          "file_name": "shagaru_magala"
+        },
+        {
+          "display_name": "Tetsucabra",
+          "file_name": "tetsucabra"
+        },
+        {
+          "display_name": "Valstrax",
+          "file_name": "valstrax"
+        },
+        {
+          "display_name": "Zamtrios",
+          "file_name": "zamtrios"
+        },
+        {
+          "display_name": "Tigerstripe Zamtrios",
+          "file_name": "tigerstripe_zamtrios"
+        },
+        {
+          "display_name": "Becky",
+          "file_name": "becky"
+        },
+        {
+          "display_name": "Kokoto Chief",
+          "file_name": "kokoto_chief"
+        },
+        {
+          "display_name": "Doris",
+          "file_name": "doris"
+        },
+        {
+          "display_name": "Patty",
+          "file_name": "patty"
+        },
+        {
+          "display_name": "Songstress",
+          "file_name": "songstress"
+        },
+        {
+          "display_name": "Armory Granny",
+          "file_name": "armory_granny"
+        },
+        {
+          "display_name": "Master Shipwright",
+          "file_name": "master_shipwright"
+        },
+        {
+          "display_name": "Trenya",
+          "file_name": "trenya"
+        },
+        {
+          "display_name": "Treshi",
+          "file_name": "treshi"
+        },
+        {
+          "display_name": "Felcote",
+          "file_name": "felcote"
+        },
+        {
+          "display_name": "Shirley",
+          "file_name": "shirley"
+        },
+        {
+          "display_name": "Pokke Chief",
+          "file_name": "pokke_chief"
+        },
+        {
+          "display_name": "Pokke Manager",
+          "file_name": "pokke_manager"
+        },
+        {
+          "display_name": "Konoha",
+          "file_name": "konoha"
+        },
+        {
+          "display_name": "The Transpurrter",
+          "file_name": "the_transpurrter"
+        },
+        {
+          "display_name": "Yukumo Chief",
+          "file_name": "yukumo_chief"
+        },
+        {
+          "display_name": "Sasayu",
+          "file_name": "sasayu"
+        },
+        {
+          "display_name": "Aisha",
+          "file_name": "aisha"
+        },
+        {
+          "display_name": "Kayamba",
+          "file_name": "kayamba"
+        },
+        {
+          "display_name": "Cha-Cha",
+          "file_name": "cha_cha"
+        },
+        {
+          "display_name": "Tanzia Port Boss",
+          "file_name": "tanzia_port_boss"
+        },
+        {
+          "display_name": "Kathy",
+          "file_name": "kathy"
+        },
+        {
+          "display_name": "Neko (Means Cat)",
+          "file_name": "neko_means_cat"
+        },
+        {
+          "display_name": "Moga Chief",
+          "file_name": "moga_chief"
+        },
+        {
+          "display_name": "Argosy Captain",
+          "file_name": "argosy_captain"
+        },
+        {
+          "display_name": "Fabius",
+          "file_name": "fabius"
+        },
+        {
+          "display_name": "Aiden",
+          "file_name": "aiden"
+        },
+        {
+          "display_name": "Caravaneer",
+          "file_name": "caravaneer"
+        },
+        {
+          "display_name": "Cheeko Sands Chief",
+          "file_name": "cheeko_sands_chief"
+        },
+        {
+          "display_name": "Nadia",
+          "file_name": "nadia"
+        },
+        {
+          "display_name": "Sophia",
+          "file_name": "sophia"
+        },
+        {
+          "display_name": "Street Cook",
+          "file_name": "street_cook"
+        },
+        {
+          "display_name": "Little Miss Forge",
+          "file_name": "little_miss_forge"
+        },
+        {
+          "display_name": "The Man",
+          "file_name": "the_man"
+        },
+        {
+          "display_name": "Julius",
+          "file_name": "julius"
+        },
+        {
+          "display_name": "Jumbo Chief",
+          "file_name": "jumbo_chief"
+        },
+        {
+          "display_name": "Wycoon",
+          "file_name": "wycoon"
+        },
+        {
+          "display_name": "Catalina",
+          "file_name": "catalina"
+        },
+        {
+          "display_name": "Chief Researcher",
+          "file_name": "chief_researcher"
+        },
+        {
+          "display_name": "Guild Manager",
+          "file_name": "guild_manager"
+        },
+        {
+          "display_name": "Luce",
+          "file_name": "luce"
+        },
+        {
+          "display_name": "Millsy",
+          "file_name": "millsy"
+        },
+        {
+          "display_name": "Ms. Meow-It-All",
+          "file_name": "ms_meow_it_all"
+        },
+        {
+          "display_name": "Hymel",
+          "file_name": "hymel"
+        },
+        {
+          "display_name": "Wehner",
+          "file_name": "wehner"
+        },
+        {
+          "display_name": "Lavanda",
+          "file_name": "lavanda"
+        }
+      ]
+    }
+  ],
+  "multi_subpack_characters": [
+    {
+      "name": "Basarios",
+      "subpacks" : [
+        "First Generation",
+        "Second Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Cephadrome",
+      "subpacks" : [
+        "First Generation",
+        "Second Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Fatalis",
+      "subpacks" : [
+        "First Generation",
+        "Second Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Black Gravios",
+      "subpacks" : [
+        "First Generation",
+        "Second Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Crimson Fatalis",
+      "subpacks" : [
+        "First Generation",
+        "Second Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Gendrome",
+      "subpacks" : [
+        "First Generation",
+        "Second Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Gravios",
+      "subpacks" : [
+        "First Generation",
+        "Second Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Gypceros",
+      "subpacks" : [
+        "First Generation",
+        "Second Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Iodrome",
+      "subpacks" : [
+        "First Generation",
+        "Second Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Khezu",
+      "subpacks" : [
+        "First Generation",
+        "Second Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Kirin",
+      "subpacks" : [
+        "First Generation",
+        "Second Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Lao-Shan Lung",
+      "subpacks" : [
+        "First Generation",
+        "Second Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Monoblos",
+      "subpacks" : [
+        "First Generation",
+        "Second Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Velocidrome",
+      "subpacks" : [
+        "First Generation",
+        "Second Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Yian Kut-Ku",
+      "subpacks" : [
+        "First Generation",
+        "Second Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Akantor",
+      "subpacks" : [
+        "Second Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Blangonga",
+      "subpacks" : [
+        "Second Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Chameleos",
+      "subpacks" : [
+        "Second Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Congalala",
+      "subpacks" : [
+        "Second Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Daimyo Hermitaur",
+      "subpacks" : [
+        "Second Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Giadrome",
+      "subpacks" : [
+        "Second Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Lavasioth",
+      "subpacks" : [
+        "Second Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Rajang",
+      "subpacks" : [
+        "Second Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Kushala Daora",
+      "subpacks" : [
+        "Second Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Shogun Ceanataur",
+      "subpacks" : [
+        "Second Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Teostra",
+      "subpacks" : [
+        "Second Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Nargacuga",
+      "subpacks" : [
+        "Second Generation",
+	"Third Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Tigrex",
+      "subpacks" : [
+        "Second Generation",
+	"Third Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Ukanlos",
+      "subpacks" : [
+        "Second Generation",
+	"Third Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Blangonga",
+      "subpacks" : [
+        "Second Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Agnaktor",
+      "subpacks" : [
+        "Third Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Alatreon",
+      "subpacks" : [
+        "Third Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Amatsumagatsuchi",
+      "subpacks" : [
+        "Third Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Arzuros",
+      "subpacks" : [
+        "Third Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Barioth",
+      "subpacks" : [
+        "Third Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Barroth",
+      "subpacks" : [
+        "Third Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Brachydios",
+      "subpacks" : [
+        "Third Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Deviljho",
+      "subpacks" : [
+        "Third Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Savage Deviljho",
+      "subpacks" : [
+        "Third Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Duramboros",
+      "subpacks" : [
+        "Third Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Great Jaggi",
+      "subpacks" : [
+        "Third Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Lagiacrus",
+      "subpacks" : [
+        "Third Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Lagombi",
+      "subpacks" : [
+        "Third Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Nibelsnarf",
+      "subpacks" : [
+        "Third Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Royal Ludroth",
+      "subpacks" : [
+        "Third Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Uragaan",
+      "subpacks" : [
+        "Third Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Volvidon",
+      "subpacks" : [
+        "Third Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Zinogre",
+      "subpacks" : [
+        "Third Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Stygian Zinogre",
+      "subpacks" : [
+        "Third Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Becky",
+      "subpacks" : [
+        "First Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Kokoto Chief",
+      "subpacks" : [
+        "First Generation",
+        "Second Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Doris",
+      "subpacks" : [
+        "First Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Patty",
+      "subpacks" : [
+        "Second Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Peddling Granny",
+      "subpacks" : [
+        "Second Generation",
+        "Third Generation"
+      ]
+    },
+    {
+      "name": "Songstress",
+      "subpacks" : [
+        "Second Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Armory Granny",
+      "subpacks" : [
+        "Second Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Master Shipwright",
+      "subpacks" : [
+        "Second Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Trenya",
+      "subpacks" : [
+        "Second Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Treshi",
+      "subpacks" : [
+        "First Generation",
+	"Second Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Felcote",
+      "subpacks" : [
+        "Second Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Shirley",
+      "subpacks" : [
+        "Second Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Pokke Chief",
+      "subpacks" : [
+        "Second Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Pokke Manager",
+      "subpacks" : [
+        "Second Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Konoha",
+      "subpacks" : [
+        "Third Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "The Transpurrter",
+      "subpacks" : [
+        "Third Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Yukumo Chief",
+      "subpacks" : [
+        "Third Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Sasayu",
+      "subpacks" : [
+        "Third Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Aisha",
+      "subpacks" : [
+        "Third Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Kayamba",
+      "subpacks" : [
+        "Third Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Cha-Cha",
+      "subpacks" : [
+        "Third Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Tanzia Port Boss",
+      "subpacks" : [
+        "Third Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Kathy",
+      "subpacks" : [
+        "Third Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Neko (Means Cat)",
+      "subpacks" : [
+        "Third Generation",
+        "Fourth Generation"
+      ]
+    },
+    {
+      "name": "Moga Chief",
+      "subpacks" : [
+        "Third Generation",
+	"Fourth Generation"
+      ]
+    },
+    {
+      "name": "Argosy Captain",
+      "subpacks" : [
+	"Third Generation",
+        "Fourth Generation"
+      ]
+    }
+  ]
+}

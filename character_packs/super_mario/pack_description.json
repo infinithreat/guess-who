@@ -1,0 +1,105 @@
+{
+  "pack_display_name": "Super Mario",
+  "uncategorized": [
+    {
+      "display_name": "Mario",
+      "file_name": "mario"
+    },
+    {
+      "display_name": "Luigi",
+      "file_name": "luigi"
+    },
+    {
+      "display_name": "Peach",
+      "file_name": "peach"
+    },
+    {
+      "display_name": "Daisy",
+      "file_name": "daisy"
+    },
+    {
+      "display_name": "Wario",
+      "file_name": "wario"
+    },
+    {
+      "display_name": "Waluigi",
+      "file_name": "waluigi"
+    },
+    {
+      "display_name": "Yoshi",
+      "file_name": "yoshi"
+    },
+    {
+      "display_name": "Birdo",
+      "file_name": "birdo"
+    },
+    {
+      "display_name": "Bowser",
+      "file_name": "bowser"
+    },
+    {
+      "display_name": "Bowser Jr.",
+      "file_name": "bowser_junior"
+    },
+    {
+      "display_name": "Toad",
+      "file_name": "toad"
+    },
+    {
+      "display_name": "Toadette",
+      "file_name": "toadette"
+    },
+    {
+      "display_name": "Donkey Kong",
+      "file_name": "donkey_kong"
+    },
+    {
+      "display_name": "Diddy Kong",
+      "file_name": "diddy_kong"
+    },
+    {
+      "display_name": "Chain Chomp",
+      "file_name": "chain_chomp"
+    },
+    {
+      "display_name": "Dry Bones",
+      "file_name": "dry_bones"
+    },
+    {
+      "display_name": "Professor E. Gadd",
+      "file_name": "e_gadd"
+    },
+    {
+      "display_name": "Goomba",
+      "file_name": "goomba"
+    },
+    {
+      "display_name": "Koopa Troopa",
+      "file_name": "koopa_troopa"
+    },
+    {
+      "display_name": "King Boo",
+      "file_name": "king_boo"
+    },
+    {
+      "display_name": "Lakitu",
+      "file_name": "lakitu"
+    },
+    {
+      "display_name": "Nabbit",
+      "file_name": "nabbit"
+    },
+    {
+      "display_name": "Petey Piranha",
+      "file_name": "petey_piranha"
+    },
+    {
+      "display_name": "Rosalina",
+      "file_name": "rosalina"
+    },
+    {
+      "display_name": "Shy Guy",
+      "file_name": "shy_guy"
+    },
+  ],
+}

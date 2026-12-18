@@ -1,0 +1,35 @@
+
+    {
+  "pack_display_name": "Baldur's Gate 3",
+  "uncategorized": [
+    {
+      "display_name": "Astarion",
+      "file_name": "astarion"
+    },
+    {
+      "display_name": "Gale",
+      "file_name": "gale"
+    },
+    {
+      "display_name": "Halsin",
+      "file_name": "halsin"
+    },
+    {
+      "display_name": "Karlach",
+      "file_name": "karlach"
+    },
+    {
+      "display_name": "Lae'zel",
+      "file_name": "laezel"
+    },
+    {
+      "display_name": "Shadowheart",
+      "file_name": "shadowheart"
+    },
+    {
+      "display_name": "Wyll",
+      "file_name": "wyll"
+    },
+
+  ],
+}

@@ -1,0 +1,225 @@
+{
+  "pack_display_name": "Hades",
+  "uncategorized": [
+    {
+      "display_name": "Achilles",
+      "file_name": "achilles"
+    },
+    {
+      "display_name": "Alecto",
+      "file_name": "alecto"
+    },
+    {
+      "display_name": "Aphrodite",
+      "file_name": "aphrodite"
+    },
+    {
+      "display_name": "Apollo",
+      "file_name": "apollo"
+    },
+    {
+      "display_name": "Arachne",
+      "file_name": "arachne"
+    },
+    {
+      "display_name": "Ares",
+      "file_name": "ares"
+    },
+    {
+      "display_name": "Artemis",
+      "file_name": "artemis"
+    },
+    {
+      "display_name": "Asterius",
+      "file_name": "asterius"
+    },
+    {
+      "display_name": "Athena",
+      "file_name": "athena"
+    },
+    {
+      "display_name": "Bouldy",
+      "file_name": "bouldy"
+    },
+    {
+      "display_name": "Cerberus",
+      "file_name": "cerberus"
+    },
+    {
+      "display_name": "Chaos",
+      "file_name": "chaos"
+    },
+    {
+      "display_name": "Charon",
+      "file_name": "charon"
+    },
+    {
+      "display_name": "Chronos",
+      "file_name": "chronos"
+    },
+    {
+      "display_name": "Circe",
+      "file_name": "circe"
+    },
+    {
+      "display_name": "Demeter",
+      "file_name": "demeter"
+    },
+    {
+      "display_name": "Dionysus",
+      "file_name": "dionysus"
+    },
+    {
+      "display_name": "Dora",
+      "file_name": "dora"
+    },
+    {
+      "display_name": "Dusa",
+      "file_name": "dusa"
+    },
+    {
+      "display_name": "Echo",
+      "file_name": "echo"
+    },
+    {
+      "display_name": "Eris",
+      "file_name": "eris"
+    },
+    {
+      "display_name": "Eurydice",
+      "file_name": "eurydice"
+    },
+    {
+      "display_name": "Hades",
+      "file_name": "hades"
+    },
+    {
+      "display_name": "Hecate",
+      "file_name": "hecate"
+    },
+    {
+      "display_name": "Hephaestus",
+      "file_name": "hephaestus"
+    },
+    {
+      "display_name": "Hera",
+      "file_name": "hera"
+    },
+    {
+      "display_name": "Heracles",
+      "file_name": "heracles"
+    },
+    {
+      "display_name": "Hermes",
+      "file_name": "hermes"
+    },
+    {
+      "display_name": "Hestia",
+      "file_name": "hestia"
+    },
+    {
+      "display_name": "Hypnos",
+      "file_name": "hypnos"
+    },
+    {
+      "display_name": "Icarus",
+      "file_name": "icarus"
+    },
+    {
+      "display_name": "Medea",
+      "file_name": "medea"
+    },
+    {
+      "display_name": "Megaera",
+      "file_name": "megaera"
+    },
+    {
+      "display_name": "Melinoë",
+      "file_name": "melinoe"
+    },
+    {
+      "display_name": "Moros",
+      "file_name": "moros"
+    },
+    {
+      "display_name": "Narcissus",
+      "file_name": "narcissus"
+    },
+    {
+      "display_name": "Nemesis",
+      "file_name": "nemesis"
+    },
+    {
+      "display_name": "Nyx",
+      "file_name": "nyx"
+    },
+    {
+      "display_name": "Odysseus",
+      "file_name": "odysseus"
+    },
+    {
+      "display_name": "Orpheus",
+      "file_name": "orpheus"
+    },
+    {
+      "display_name": "Patroclus",
+      "file_name": "patroclus"
+    },
+    {
+      "display_name": "Persephone",
+      "file_name": "persephone"
+    },
+    {
+      "display_name": "Polyphemus",
+      "file_name": "polyphemus"
+    },
+    {
+      "display_name": "Poseidon",
+      "file_name": "poseidon"
+    },
+    {
+      "display_name": "Prometheus",
+      "file_name": "prometheus"
+    },
+    {
+      "display_name": "Schelemeus",
+      "file_name": "schelemeus"
+    },
+    {
+      "display_name": "Scylla",
+      "file_name": "scylla"
+    },
+    {
+      "display_name": "Selene",
+      "file_name": "selene"
+    },
+    {
+      "display_name": "Sisyphus",
+      "file_name": "sisyphus"
+    },
+    {
+      "display_name": "Skelly",
+      "file_name": "skelly"
+    },
+    {
+      "display_name": "Thanatos",
+      "file_name": "thanatos"
+    },
+    {
+      "display_name": "Theseus",
+      "file_name": "theseus"
+    },
+    {
+      "display_name": "Tisiphone",
+      "file_name": "tisiphone"
+    },
+    {
+      "display_name": "Zagreus",
+      "file_name": "zagreus"
+    },
+    {
+      "display_name": "Zeus",
+      "file_name": "zeus"
+    }
+  ],
+}
