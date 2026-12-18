@@ -1,0 +1,167 @@
+{
+  "pack_display_name": "Luigi's Mansion",
+  "subpacks": [
+  {
+    "name": "Luigi (turn off with Mario Pack)",
+    "characters": [
+    {
+      "display_name": "Luigi",
+      "file_name": "luigi_lm"
+    }
+      ]
+    },
+    {
+    "name": "Luigi's Mansion 1",
+    "characters": [
+    {
+      "display_name": "Professor E. Gadd",
+      "file_name": "e_gadd"
+    },
+    {
+      "display_name": "Biff Atlas",
+      "file_name": "biff_atlas"
+    },
+    {
+      "display_name": "Blue Twirler",
+      "file_name": "blue_twirler"
+    },
+    {
+      "display_name": "Bogmire",
+      "file_name": "bogmire"
+    },
+    {
+      "display_name": "Boolossus",
+      "file_name": "boolossus"
+    },
+    {
+      "display_name": "Bowling Ghost",
+      "file_name": "bowling_ghost"
+    },
+    {
+      "display_name": "Ceiling Surprise",
+      "file_name": "ceiling_surprise"
+    },
+    {
+      "display_name": "Chauncey",
+      "file_name": "chauncey"
+    },
+    {
+      "display_name": "Clockwork Soldiers",
+      "file_name": "clockwork_soldiers"
+    },
+    {
+      "display_name": "Garbage Ghost",
+      "file_name": "garbage_ghost"
+    },
+    {
+      "display_name": "Ghost Guy",
+      "file_name": "ghost_guy"
+    },
+    {
+      "display_name": "Ghost Mouse",
+      "file_name": "ghost_mouse"
+    },
+    {
+      "display_name": "Gold Ghost",
+      "file_name": "gold_ghost"
+    },
+    {
+      "display_name": "Gold Mouse",
+      "file_name": "gold_mouse"
+    },
+    {
+      "display_name": "Grabbing Ghost",
+      "file_name": "grabbing_ghost"
+    },
+    {
+      "display_name": "Henry & Orville",
+      "file_name": "henry_and_orville"
+    },
+    {
+      "display_name": "Jarvis",
+      "file_name": "jarvis"
+    },
+    {
+      "display_name": "Mr. Luggs",
+      "file_name": "luggs"
+    },
+    {
+      "display_name": "Lydia",
+      "file_name": "lydia"
+    },
+    {
+      "display_name": "Madame Clairvoya",
+      "file_name": "madame_clairvoya"
+    },
+    {
+      "display_name": "Melody Pianissima",
+      "file_name": "melody_pianissima"
+    },
+    {
+      "display_name": "Miss Petunia",
+      "file_name": "miss_petunia"
+    },
+    {
+      "display_name": "Mr. Bones",
+      "file_name": "mr_bones"
+    },
+    {
+      "display_name": "Nana",
+      "file_name": "nana"
+    },
+    {
+      "display_name": "Neville",
+      "file_name": "neville"
+    },
+    {
+      "display_name": "Purple Bomber",
+      "file_name": "purple_bomber"
+    },
+    {
+      "display_name": "Purple Puncher",
+      "file_name": "purple_puncher"
+    },
+    {
+      "display_name": "Shivers",
+      "file_name": "shivers"
+    },
+    {
+      "display_name": "Sir Weston",
+      "file_name": "sir_weston"
+    },
+    {
+      "display_name": "Slim Bankshot",
+      "file_name": "slim_bankshot"
+    },
+    {
+      "display_name": "Speedy Spirit",
+      "file_name": "speedy_spirit"
+    },
+    {
+      "display_name": "Spooky",
+      "file_name": "spooky"
+    },
+    {
+      "display_name": "Sue Pea",
+      "file_name": "sue_pea"
+    },
+    {
+      "display_name": "Uncle Grimmly",
+      "file_name": "uncle_grimmly"
+    },
+    {
+      "display_name": "Vincent Van Gore",
+      "file_name": "van_gore"
+    },
+    {
+      "display_name": "Waiter Ghost",
+      "file_name": "waiter"
+    },
+    {
+      "display_name": "The Floating Whirlindas",
+      "file_name": "whirlindas"
+    }
+      ]
+    }
+  ]
+}

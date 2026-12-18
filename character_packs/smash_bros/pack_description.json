@@ -1,0 +1,714 @@
+{
+  "pack_display_name": "Super Smash Bros.",
+  "subpacks": [
+  {
+    "name": "Super Mario & Yoshi",
+    "characters": [
+    {
+      "display_name": "Mario",
+      "file_name": "01_mario"
+    },
+    {
+      "display_name": "Yoshi",
+      "file_name": "05_yoshi"
+    },
+    {
+      "display_name": "Luigi",
+      "file_name": "09_luigi"
+    },
+    {
+      "display_name": "Princess Peach",
+      "file_name": "13_peach"
+    },
+    {
+      "display_name": "Princess Daisy",
+      "file_name": "13e_daisy"
+    },
+    {
+      "display_name": "Bowser",
+      "file_name": "14_bowser"
+    },
+    {
+      "display_name": "Dr. Mario",
+      "file_name": "18_doc"
+    },
+    {
+      "display_name": "Wario",
+      "file_name": "30_wario_the_idea"
+    },
+    {
+      "display_name": "Rosalina & Luma",
+      "file_name": "48_rosalina"
+    },
+    {
+      "display_name": "Bowser Jr.",
+      "file_name": "58_bowser_jr"
+    },
+    {
+      "display_name": "Iggy Koopa",
+      "file_name": "58e_iggy"
+    },
+    {
+      "display_name": "Larry Koopa",
+      "file_name": "58e_larry"
+    },
+    {
+      "display_name": "Lemmy Koopa",
+      "file_name": "58e_lemmy"
+    },
+    {
+      "display_name": "Ludwig Von Koopa",
+      "file_name": "58e_ludwig"
+    },
+    {
+      "display_name": "Morton Koopa",
+      "file_name": "58e_morton"
+    },
+    {
+      "display_name": "Roy Koopa",
+      "file_name": "58e_roy"
+    },
+    {
+      "display_name": "Wendy O. Koopa",
+      "file_name": "58e_wendy"
+    },
+    {
+      "display_name": "Piranha Plant",
+      "file_name": "70_piranha_plant"
+    },
+    {
+      "display_name": "Petey Piranha",
+      "file_name": "petey"
+    }
+      ]
+    },
+    {
+    "name": "Donkey Kong",
+    "characters": [ 
+    {
+      "display_name": "Donkey Kong",
+      "file_name": "02_dk"
+    },      
+    {
+      "display_name": "Diddy Kong",
+      "file_name": "36_diddy"
+    },
+    {
+      "display_name": "King K. Rool",
+      "file_name": "67_k_rool"
+    }
+      ]
+    },
+    {
+    "name": "Zelda",
+    "characters": [ 
+    {
+      "display_name": "Link",
+      "file_name": "03_link"
+    },      
+    {
+      "display_name": "Shiek",
+      "file_name": "16_shiek"
+    },
+    {
+      "display_name": "Zelda",
+      "file_name": "17_zelda"
+    },
+    {
+      "display_name": "Young Link",
+      "file_name": "22_young_link"
+    },
+    {
+      "display_name": "Ganondorf",
+      "file_name": "23_ganondorf"
+    },
+    {
+      "display_name": "Toon Link",
+      "file_name": "43_toon_link"
+    },
+    {
+      "display_name": "Ganon",
+      "file_name": "ganon"
+    }
+      ]
+    },
+    {
+    "name": "Metroid",
+    "characters": [ 
+    {
+      "display_name": "Samus Aran",
+      "file_name": "04_samus"
+    },      
+    {
+      "display_name": "Dark Samus",
+      "file_name": "04e_dark_samus"
+    },
+    {
+      "display_name": "Zero Suit Samus",
+      "file_name": "29_zss"
+    },
+    {
+      "display_name": "Ridley",
+      "file_name": "65_ridley"
+    }
+      ]
+    },
+    {
+    "name": "Kirby",
+    "characters": [ 
+    {
+      "display_name": "Kirby",
+      "file_name": "06_kirby"
+    },      
+    {
+      "display_name": "Meta Knight",
+      "file_name": "27_meta_knight"
+    },
+    {
+      "display_name": "King Dedede",
+      "file_name": "39_king_dedede"
+    },
+    {
+      "display_name": "Marx",
+      "file_name": "marx_but_hes_pissed"
+    }
+      ]
+    },
+    {
+    "name": "Star Fox",
+    "characters": [ 
+    {
+      "display_name": "Fox McCloud",
+      "file_name": "07_fox"
+    },      
+    {
+      "display_name": "Falco Lombardi",
+      "file_name": "20_falco"
+    },
+    {
+      "display_name": "Wolf",
+      "file_name": "44_wolf"
+    }
+      ]
+    },
+    {
+    "name": "Pokemon",
+    "characters": [ 
+    {
+      "display_name": "Pikachu",
+      "file_name": "08_pikachu"
+    },      
+    {
+      "display_name": "Jigglypuff",
+      "file_name": "12_jigglypuff"
+    },
+    {
+      "display_name": "Pichu",
+      "file_name": "19_pichu"
+    },
+    {
+      "display_name": "Mewtwo",
+      "file_name": "24_mewtwo"
+    },      
+    {
+      "display_name": "Pokemon Trainer (Red)",
+      "file_name": "33_pt_m"
+    },
+    {
+      "display_name": "Pokemon Trainer (Green)",
+      "file_name": "33_pt_f"
+    },
+    {
+      "display_name": "Squirtle",
+      "file_name": "33e_squirt"
+    },      
+    {
+      "display_name": "Ivysaur",
+      "file_name": "34_ivy"
+    },
+    {
+      "display_name": "Charizard",
+      "file_name": "35_charizard"
+    },
+    {
+      "display_name": "Lucario",
+      "file_name": "41_lucario"
+    },      
+    {
+      "display_name": "Greninja",
+      "file_name": "50_greninja"
+    },
+    {
+      "display_name": "Incineroar",
+      "file_name": "69_incineroar"
+    }
+      ]
+    },
+    {
+    "name": "Mother",
+    "characters": [ 
+    {
+      "display_name": "Ness",
+      "file_name": "10_ness"
+    },
+    {
+      "display_name": "Lucas",
+      "file_name": "37_lucas"
+    },
+    {
+      "display_name": "Porky",
+      "file_name": "porky"
+    }
+      ]
+    },
+    {
+    "name": "F-Zero",
+    "characters": [ 
+    {
+      "display_name": "Captain Falcon",
+      "file_name": "11_falcon"
+    }
+      ]
+    },
+    {
+    "name": "Ice Climbers",
+    "characters": [ 
+    {
+      "display_name": "Ice Climbers",
+      "file_name": "15_icies"
+    }
+      ]
+    },
+    {
+    "name": "Fire Emblem",
+    "characters": [ 
+    {
+      "display_name": "Marth",
+      "file_name": "21_marth"
+    },
+    {
+      "display_name": "Lucina",
+      "file_name": "21_lucina"
+    },
+    {
+      "display_name": "Roy",
+      "file_name": "25_roy"
+    },
+    {
+      "display_name": "Chrom",
+      "file_name": "25e_chrom"
+    },
+    {
+      "display_name": "Ike",
+      "file_name": "32_ike"
+    },
+    {
+      "display_name": "Robin (M)",
+      "file_name": "56_robin_m"
+    },
+    {
+      "display_name": "Robin (F)",
+      "file_name": "56_robin_f"
+    },
+    {
+      "display_name": "Corrin (M)",
+      "file_name": "62_corrin_m"
+    },
+    {
+      "display_name": "Corrin (F)",
+      "file_name": "62_corrin_f"
+    },
+    {
+      "display_name": "Byleth (M)",
+      "file_name": "75_byleth_m"
+    },
+    {
+      "display_name": "Byleth (F)",
+      "file_name": "75_byleth_f"
+    }
+      ]
+    },
+    {
+    "name": "Game & Watch",
+    "characters": [ 
+    {
+      "display_name": "Mr. Game & Watch",
+      "file_name": "26_gamewatch"
+    }
+      ]
+    },
+    {
+    "name": "Kid Icarus",
+    "characters": [ 
+    {
+      "display_name": "Pit",
+      "file_name": "28_pit"
+    },
+    {
+      "display_name": "Dark Pit",
+      "file_name": "28e_dark_pit"
+    },
+    {
+      "display_name": "Palutena",
+      "file_name": "54_palutena"
+    }
+      ]
+    },
+    {
+    "name": "Metal Gear",
+    "characters": [ 
+    {
+      "display_name": "Snake",
+      "file_name": "31_snake"
+    }
+      ]
+    },
+    {
+    "name": "Sonic",
+    "characters": [ 
+    {
+      "display_name": "Sonic",
+      "file_name": "38_sonic"
+    }
+      ]
+    },
+    {
+    "name": "Pikmin",
+    "characters": [ 
+    {
+      "display_name": "Olimar",
+      "file_name": "40_olimar"
+    },
+    {
+      "display_name": "Alph",
+      "file_name": "40e_alph"
+    }
+      ]
+    },
+    {
+    "name": "R.O.B.",
+    "characters": [ 
+    {
+      "display_name": "R.O.B.",
+      "file_name": "42_rob"
+    }
+      ]
+    },
+    {
+    "name": "Animal Crossing",
+    "characters": [ 
+    {
+      "display_name": "Villager",
+      "file_name": "45_villager"
+    },
+    {
+      "display_name": "Isabelle",
+      "file_name": "68_isabelle"
+    }
+      ]
+    },
+    {
+    "name": "Mega Man",
+    "characters": [ 
+    {
+      "display_name": "Mega Man",
+      "file_name": "46_mega_man"
+    }
+      ]
+    },
+    {
+    "name": "Wii",
+    "characters": [ 
+    {
+      "display_name": "Wii Fit Trainer",
+      "file_name": "47_wiifit"
+    }
+      ]
+    },
+    {
+    "name": "Punch-Out!!",
+    "characters": [ 
+    {
+      "display_name": "Little Mac",
+      "file_name": "49_little_mac"
+    }
+      ]
+    },
+    {
+    "name": "Mii",
+    "characters": [ 
+    {
+      "display_name": "Mii Brawler",
+      "file_name": "51_mii_brawl"
+    },
+    {
+      "display_name": "Mii Swordfighter",
+      "file_name": "52_mii_sword"
+    },
+    {
+      "display_name": "Mii Gunner",
+      "file_name": "53_mii_gun"
+    }
+      ]
+    },
+    {
+    "name": "PAC-MAN",
+    "characters": [ 
+    {
+      "display_name": "PAC-MAN",
+      "file_name": "55_pac_man"
+    }
+      ]
+    },
+    {
+    "name": "Xenoblade Chronicles",
+    "characters": [ 
+    {
+      "display_name": "Shulk",
+      "file_name": "57_shulk"
+    },
+    {
+      "display_name": "Pyra",
+      "file_name": "79_pyra"
+    },
+    {
+      "display_name": "Mythra",
+      "file_name": "80_mythra"
+    }
+      ]
+    },
+    {
+    "name": "Duck Hunt",
+    "characters": [ 
+    {
+      "display_name": "Duck Hunt",
+      "file_name": "59_duck_hunt"
+    }
+      ]
+    },
+    {
+    "name": "Street Fighter",
+    "characters": [ 
+    {
+      "display_name": "Ryu",
+      "file_name": "60_ryu"
+    },
+    {
+      "display_name": "Ken",
+      "file_name": "60e_ken"
+    }
+      ]
+    },
+    {
+    "name": "Final Fantasy",
+    "characters": [ 
+    {
+      "display_name": "Cloud Strife",
+      "file_name": "61_cloud"
+    },
+    {
+      "display_name": "Sephiroth",
+      "file_name": "78_sephiroth"
+    }
+      ]
+    },
+    {
+    "name": "Bayonetta",
+    "characters": [ 
+    {
+      "display_name": "Bayonetta",
+      "file_name": "63e_bayonetta"
+    }
+      ]
+    },
+    {
+    "name": "Splatoon",
+    "characters": [ 
+    {
+      "display_name": "Inkling (F)",
+      "file_name": "64_inkling_f"
+    },
+    {
+      "display_name": "Inkling (M)",
+      "file_name": "64_inkling_m"
+    }
+      ]
+    },
+    {
+    "name": "Castlevania",
+    "characters": [ 
+    {
+      "display_name": "Simon Belmont",
+      "file_name": "66_simon"
+    },
+    {
+      "display_name": "Richter Belmont",
+      "file_name": "66e_richter"
+    },
+    {
+      "display_name": "Dracula",
+      "file_name": "dracula"
+    }
+      ]
+    },
+    {
+    "name": "Persona",
+    "characters": [ 
+    {
+      "display_name": "Joker",
+      "file_name": "71_joker"
+    }
+      ]
+    },
+    {
+    "name": "Dragon Quest",
+    "characters": [ 
+    {
+      "display_name": "Hero (Eleven)",
+      "file_name": "72_hero"
+    },
+    {
+      "display_name": "Hero (Arusu)",
+      "file_name": "72e_hero"
+    },
+    {
+      "display_name": "Hero (Solo)",
+      "file_name": "72e2_hero"
+    },
+    {
+      "display_name": "Hero (Eight)",
+      "file_name": "72e3_hero"
+    }
+      ]
+    },
+    {
+    "name": "Banjo-Kazooie",
+    "characters": [ 
+    {
+      "display_name": "Banjo & Kazooie",
+      "file_name": "73_banjo"
+    }
+      ]
+    },
+    {
+    "name": "Fatal Fury",
+    "characters": [ 
+    {
+      "display_name": "Terry Bogard",
+      "file_name": "74_terry"
+    }
+      ]
+    },
+    {
+    "name": "ARMS",
+    "characters": [ 
+    {
+      "display_name": "Min Min",
+      "file_name": "76_min_min"
+    }
+      ]
+    },
+    {
+    "name": "Minecraft",
+    "characters": [ 
+    {
+      "display_name": "Steve",
+      "file_name": "77_steve"
+    },
+    {
+      "display_name": "Alex",
+      "file_name": "77e_alex"
+    },
+    {
+      "display_name": "Zombie",
+      "file_name": "77e2_zombie"
+    },
+    {
+      "display_name": "Enderman",
+      "file_name": "77e3_enderman"
+    }
+      ]
+    },
+    {
+    "name": "Tekken",
+    "characters": [ 
+    {
+      "display_name": "Kazuya Mishima",
+      "file_name": "81_kazuya"
+    }
+      ]
+    },
+    {
+    "name": "Kingdom Hearts",
+    "characters": [ 
+    {
+      "display_name": "Sora",
+      "file_name": "82_sora"
+    }
+      ]
+    },
+    {
+    "name": "Monster Hunter",
+    "characters": [ 
+    {
+      "display_name": "Rathalos",
+      "file_name": "rathalos"
+    }
+      ]
+    },
+    {
+    "name": "Bosses",
+    "characters": [ 
+    {
+      "display_name": "Crazy Hand",
+      "file_name": "crazy_hand"
+    },
+    {
+      "display_name": "Dharkon",
+      "file_name": "dharkon"
+    },
+    {
+      "display_name": "Galeem",
+      "file_name": "galeem"
+    },
+    {
+      "display_name": "Giga Bowser",
+      "file_name": "giga_bowser"
+    },
+    {
+      "display_name": "Master Core",
+      "file_name": "master_core"
+    },
+    {
+      "display_name": "Master Hand",
+      "file_name": "master_hand"
+    }
+      ]
+    },
+    {
+    "name": "Subspace Emissary",
+    "characters": [ 
+    {
+      "display_name": "Ancient Minister",
+      "file_name": "ancient_minister"
+    },
+    {
+      "display_name": "Duon",
+      "file_name": "duon"
+    },
+    {
+      "display_name": "Galleom",
+      "file_name": "Galleom"
+    },
+    {
+      "display_name": "Primid",
+      "file_name": "primid"
+    },
+    {
+      "display_name": "Tabuu",
+      "file_name": "tabuu"
+    }
+      ]
+    }
+  ]
+}
